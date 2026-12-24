@@ -1,0 +1,417 @@
+
+(footprint QFP80P1200X1200X120-44N (layer F.Cu) (tedit 6B2B9145)
+  (descr "")
+  (attr smd)
+  (fp_text reference REF** (at -2.58849 -8.02482 0) (layer F.SilkS)
+    (effects (font (size 1.40188976378 1.40188976378) (thickness 0.15)))
+  )
+  (fp_text value QFP80P1200X1200X120-44N (at 13.46939 8.13662 0) (layer F.Fab)
+    (effects (font (size 1.40181102362 1.40181102362) (thickness 0.15)))
+  )
+  (pad 1 smd rect (at -5.9 -4.0) (size 1.5 0.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 2 smd rect (at -5.9 -3.2) (size 1.5 0.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 3 smd rect (at -5.9 -2.4) (size 1.5 0.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 4 smd rect (at -5.9 -1.6) (size 1.5 0.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 5 smd rect (at -5.9 -0.8) (size 1.5 0.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 6 smd rect (at -5.9 0.0) (size 1.5 0.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 7 smd rect (at -5.9 0.8) (size 1.5 0.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 8 smd rect (at -5.9 1.6) (size 1.5 0.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 9 smd rect (at -5.9 2.4) (size 1.5 0.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 10 smd rect (at -5.9 3.2) (size 1.5 0.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 11 smd rect (at -5.9 4.0) (size 1.5 0.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 12 smd rect (at -4.0 5.9) (size 0.5 1.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 13 smd rect (at -3.2 5.9) (size 0.5 1.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 14 smd rect (at -2.4 5.9) (size 0.5 1.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 15 smd rect (at -1.6 5.9) (size 0.5 1.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 16 smd rect (at -0.8 5.9) (size 0.5 1.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 17 smd rect (at 0.0 5.9) (size 0.5 1.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 18 smd rect (at 0.8 5.9) (size 0.5 1.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 19 smd rect (at 1.6 5.9) (size 0.5 1.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 20 smd rect (at 2.4 5.9) (size 0.5 1.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 21 smd rect (at 3.2 5.9) (size 0.5 1.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 22 smd rect (at 4.0 5.9) (size 0.5 1.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 23 smd rect (at 5.9 4.0) (size 1.5 0.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 24 smd rect (at 5.9 3.2) (size 1.5 0.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 25 smd rect (at 5.9 2.4) (size 1.5 0.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 26 smd rect (at 5.9 1.6) (size 1.5 0.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 27 smd rect (at 5.9 0.8) (size 1.5 0.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 28 smd rect (at 5.9 0.0) (size 1.5 0.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 29 smd rect (at 5.9 -0.8) (size 1.5 0.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 30 smd rect (at 5.9 -1.6) (size 1.5 0.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 31 smd rect (at 5.9 -2.4) (size 1.5 0.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 32 smd rect (at 5.9 -3.2) (size 1.5 0.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 33 smd rect (at 5.9 -4.0) (size 1.5 0.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 34 smd rect (at 4.0 -5.9) (size 0.5 1.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 35 smd rect (at 3.2 -5.9) (size 0.5 1.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 36 smd rect (at 2.4 -5.9) (size 0.5 1.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 37 smd rect (at 1.6 -5.9) (size 0.5 1.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 38 smd rect (at 0.8 -5.9) (size 0.5 1.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 39 smd rect (at 0.0 -5.9) (size 0.5 1.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 40 smd rect (at -0.8 -5.9) (size 0.5 1.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 41 smd rect (at -1.6 -5.9) (size 0.5 1.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 42 smd rect (at -2.4 -5.9) (size 0.5 1.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 43 smd rect (at -3.2 -5.9) (size 0.5 1.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (pad 44 smd rect (at -4.0 -5.9) (size 0.5 1.5) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
+  (fp_line (start -4.8 -4.8) (end 4.8 -4.8) (layer F.SilkS) (width 0.2032))
+  (fp_line (start 4.8 -4.8) (end 4.8 4.8) (layer F.SilkS) (width 0.2032))
+  (fp_line (start 4.8 4.8) (end -4.8 4.8) (layer F.SilkS) (width 0.2032))
+  (fp_line (start -4.8 4.8) (end -4.8 -4.8) (layer F.SilkS) (width 0.2032))
+  (fp_circle (center -4.0 -4.0) (end -3.7173 -4.0) (layer F.SilkS) (width 0.254))
+  (fp_poly
+    (pts
+      (xy -6.10112 -4.1999)
+      (xy -4.95 -4.1999)
+      (xy -4.95 -3.80073)
+      (xy -6.10112 -3.80073)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy -6.10537 -3.4)
+      (xy -4.95 -3.4)
+      (xy -4.95 -3.00259)
+      (xy -6.10537 -3.00259)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy -6.10731 -2.5999)
+      (xy -4.95 -2.5999)
+      (xy -4.95 -2.2025)
+      (xy -6.10731 -2.2025)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy -6.10518 -1.8001)
+      (xy -4.95 -1.8001)
+      (xy -4.95 -1.40117)
+      (xy -6.10518 -1.40117)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy -6.10239 -1.0)
+      (xy -4.95 -1.0)
+      (xy -4.95 -0.600125)
+      (xy -6.10239 -0.600125)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy -6.11055 -0.1999)
+      (xy -4.95 -0.1999)
+      (xy -4.95 0.200243)
+      (xy -6.11055 0.200243)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy -6.11061 0.5999)
+      (xy -4.95 0.5999)
+      (xy -4.95 1.00172)
+      (xy -6.11061 1.00172)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy -6.10712 1.4)
+      (xy -4.95 1.4)
+      (xy -4.95 1.80217)
+      (xy -6.10712 1.80217)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy -6.10214 2.1999)
+      (xy -4.95 2.1999)
+      (xy -4.95 2.60077)
+      (xy -6.10214 2.60077)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy -6.10078 3.0)
+      (xy -4.95 3.0)
+      (xy -4.95 3.40038)
+      (xy -6.10078 3.40038)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy -6.10232 3.8001)
+      (xy -4.95 3.8001)
+      (xy -4.95 4.20143)
+      (xy -6.10232 4.20143)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy -4.20588 4.95)
+      (xy -3.8001 4.95)
+      (xy -3.8001 6.10879)
+      (xy -4.20588 6.10879)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy -3.40256 4.95)
+      (xy -3.0 4.95)
+      (xy -3.0 6.10469)
+      (xy -3.40256 6.10469)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy -2.60055 4.95)
+      (xy -2.1999 4.95)
+      (xy -2.1999 6.10163)
+      (xy -2.60055 6.10163)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy -1.80029 4.95)
+      (xy -1.4 4.95)
+      (xy -1.4 6.10073)
+      (xy -1.80029 6.10073)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy -1.00072 4.95)
+      (xy -0.5999 4.95)
+      (xy -0.5999 6.10449)
+      (xy -1.00072 6.10449)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy -0.199926 4.95)
+      (xy 0.1999 4.95)
+      (xy 0.1999 6.10089)
+      (xy -0.199926 6.10089)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy 0.600195 4.95)
+      (xy 1.0 4.95)
+      (xy 1.0 6.1031)
+      (xy 0.600195 6.1031)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy 1.40046 4.95)
+      (xy 1.8001 4.95)
+      (xy 1.8001 6.10211)
+      (xy 1.40046 6.10211)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy 2.20209 4.95)
+      (xy 2.5999 4.95)
+      (xy 2.5999 6.10618)
+      (xy 2.20209 6.10618)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy 3.00451 4.95)
+      (xy 3.4 4.95)
+      (xy 3.4 6.10928)
+      (xy 3.00451 6.10928)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy 3.80558 4.95)
+      (xy 4.1999 4.95)
+      (xy 4.1999 6.1089)
+      (xy 3.80558 6.1089)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy 4.95946 3.8001)
+      (xy 6.1001 3.8001)
+      (xy 6.1001 4.20793)
+      (xy 4.95946 4.20793)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy 4.95674 3.0)
+      (xy 6.1001 3.0)
+      (xy 6.1001 3.40463)
+      (xy 4.95674 3.40463)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy 4.95062 2.1999)
+      (xy 6.1001 2.1999)
+      (xy 6.1001 2.60022)
+      (xy 4.95062 2.60022)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy 4.95671 1.4)
+      (xy 6.1001 1.4)
+      (xy 6.1001 1.80254)
+      (xy 4.95671 1.80254)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy 4.95797 0.5999)
+      (xy 6.1001 0.5999)
+      (xy 6.1001 1.00161)
+      (xy 4.95797 1.00161)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy 4.95329 -0.1999)
+      (xy 6.1001 -0.1999)
+      (xy 6.1001 0.200033)
+      (xy 4.95329 0.200033)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy 4.95903 -1.0)
+      (xy 6.1001 -1.0)
+      (xy 6.1001 -0.600994)
+      (xy 4.95903 -0.600994)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy 4.95859 -1.8001)
+      (xy 6.1001 -1.8001)
+      (xy 6.1001 -1.40243)
+      (xy 4.95859 -1.40243)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy 4.95511 -2.5999)
+      (xy 6.1001 -2.5999)
+      (xy 6.1001 -2.20217)
+      (xy 4.95511 -2.20217)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy 4.95863 -3.4)
+      (xy 6.1001 -3.4)
+      (xy 6.1001 -3.00523)
+      (xy 4.95863 -3.00523)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy 4.95155 -4.1999)
+      (xy 6.1001 -4.1999)
+      (xy 6.1001 -3.80129)
+      (xy 4.95155 -3.80129)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy 3.80308 -6.1001)
+      (xy 4.1999 -6.1001)
+      (xy 4.1999 -4.95388)
+      (xy 3.80308 -4.95388)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy 3.00194 -6.1001)
+      (xy 3.4 -6.1001)
+      (xy 3.4 -4.95321)
+      (xy 3.00194 -4.95321)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy 2.19992 -6.1001)
+      (xy 2.5999 -6.1001)
+      (xy 2.5999 -4.95004)
+      (xy 2.19992 -4.95004)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy 1.40166 -6.1001)
+      (xy 1.8001 -6.1001)
+      (xy 1.8001 -4.95585)
+      (xy 1.40166 -4.95585)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy 0.600704 -6.1001)
+      (xy 1.0 -6.1001)
+      (xy 1.0 -4.95663)
+      (xy 0.600704 -4.95663)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy -0.200285 -6.1001)
+      (xy 0.1999 -6.1001)
+      (xy 0.1999 -4.95954)
+      (xy -0.200285 -4.95954)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy -1.00037 -6.1001)
+      (xy -0.5999 -6.1001)
+      (xy -0.5999 -4.95181)
+      (xy -1.00037 -4.95181)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy -1.80343 -6.1001)
+      (xy -1.4 -6.1001)
+      (xy -1.4 -4.95915)
+      (xy -1.80343 -4.95915)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy -2.60116 -6.1001)
+      (xy -2.1999 -6.1001)
+      (xy -2.1999 -4.9524)
+      (xy -2.60116 -4.9524)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy -3.4035 -6.1001)
+      (xy -3.0 -6.1001)
+      (xy -3.0 -4.9551)
+      (xy -3.4035 -4.9551)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_poly
+    (pts
+      (xy -4.20764 -6.1001)
+      (xy -3.8001 -6.1001)
+      (xy -3.8001 -4.95912)
+      (xy -4.20764 -4.95912)
+    ) (layer F.Fab) (width 0.01)
+  )
+  (fp_circle (center -6.2 -5.05) (end -5.946 -5.05) (layer F.SilkS) (width 0.0))
+  (fp_line (start -7.0 -7.0) (end 7.0 -7.0) (layer F.CrtYd) (width 0.05))
+  (fp_line (start 7.0 -7.0) (end 7.0 7.0) (layer F.CrtYd) (width 0.05))
+  (fp_line (start 7.0 7.0) (end -7.0 7.0) (layer F.CrtYd) (width 0.05))
+  (fp_line (start -7.0 7.0) (end -7.0 -7.0) (layer F.CrtYd) (width 0.05))
+)
