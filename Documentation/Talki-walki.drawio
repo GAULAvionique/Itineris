@@ -1,0 +1,375 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="BGjReToLkHmlUnGhuJhf">
+    <mxGraphModel dx="677" dy="948" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="zone_pwr" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontStyle=1;fontSize=13;fillColor=#fff8ee;strokeColor=#d79b00;dashed=1;dashPattern=8 4;" value="&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;ALIMENTATION, CHARGE &amp;amp; BMS" vertex="1">
+          <mxGeometry height="400" width="875" x="20" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_rf" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontStyle=1;fontSize=13;fillColor=#f2faf0;strokeColor=#82b366;dashed=1;dashPattern=8 4;" value="&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;RADIO VHF &amp;amp; AUDIO" vertex="1">
+          <mxGeometry height="410" width="785" x="920" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_mcu" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontStyle=1;fontSize=13;fillColor=#f0f6fc;strokeColor=#6c8ebf;dashed=1;dashPattern=8 4;" value="&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;MCU, PROGRAMMATION &amp;amp; AFFICHAGE" vertex="1">
+          <mxGeometry height="410" width="830" x="490" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="zone_ui" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontStyle=1;fontSize=13;fillColor=#f5f5f5;strokeColor=#666666;dashed=1;dashPattern=8 4;" value="HORLOGE &amp;amp; CONTRÔLES" vertex="1">
+          <mxGeometry height="430" width="210" x="1390" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="batt" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;" value="Batterie Li-ion&lt;br&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;3.7V (1S - 3A)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="55" width="135" x="45" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="jst" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;b&gt;Connecteur Batterie&lt;br&gt;&lt;/b&gt;JST-XH/PH" vertex="1">
+          <mxGeometry height="55" width="135" x="210" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="bms" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;b&gt;BMS 1S&lt;br&gt;&lt;/b&gt;DW01A + FS8205A" vertex="1">
+          <mxGeometry height="55" width="135" x="370" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ptc_vbat" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;b&gt;Fuse SMD 3A&lt;br&gt;&lt;/b&gt;(Protection VBAT)" vertex="1">
+          <mxGeometry height="55" width="135" x="555" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="tp4056" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="&lt;b&gt;Chargeur Li-ion&lt;br&gt;&lt;/b&gt;BQ24090DGQR (1A)" vertex="1">
+          <mxGeometry height="55" width="135" x="385" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="powerpath" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;" value="Power Path&lt;br&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;DMP2035U-7 + SS34&lt;br&gt;&lt;i&gt;VBUS / VBAT → VSYS&lt;/i&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="65" width="135" x="555" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="sw_onoff" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontStyle=1;" value="Switch ON / OFF&lt;br&gt;&lt;i style=&quot;font-weight: normal;&quot;&gt;Coupure VSYS&lt;/i&gt;&lt;div&gt;&lt;i style=&quot;font-weight: normal;&quot;&gt;Tolérance: 3A&lt;/i&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="65" width="130" x="745" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="usbc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontStyle=1;" value="Connecteur USB-C&lt;br&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;+ ESD USBLC6-2SC6&lt;br&gt;&lt;i&gt;5V VBUS / D+ D-&lt;/i&gt;&lt;br&gt;&lt;i&gt;5.1kΩ CC1/CC2&lt;/i&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="85" width="135" x="45" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="ptc_vbus" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;b&gt;Polyfuse 2.5A&lt;br&gt;&lt;/b&gt;(Protection VBUS)&lt;div&gt;+ Ferrit 600&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Ω&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&amp;nbsp;@ 100MHz&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="155" x="258" y="327.5" as="geometry" />
+        </mxCell>
+        <mxCell id="tag_3v3_mic" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontSize=11;" value="3.3V" vertex="1">
+          <mxGeometry height="26" width="50" x="935" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="rc_mic" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;b&gt;Filtre RC&lt;/b&gt;&lt;br&gt;&lt;i&gt;1kΩ + 10µF&lt;/i&gt;" vertex="1">
+          <mxGeometry height="40" width="100" x="1005" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="mic" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;Microphone Électret&lt;br&gt;&lt;/b&gt;&lt;i&gt;Polarisation 3.3V filtré&lt;br&gt;+ Cap 1µF&lt;/i&gt;" vertex="1">
+          <mxGeometry height="55" width="155" x="935" y="128" as="geometry" />
+        </mxCell>
+        <mxCell id="sma" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" value="Connecteur SMA&lt;br&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;50Ω (Piste RF)&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;+ LPF VHF&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="135" x="1140" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="ferrite" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;div&gt;&lt;b&gt;VHF PWR Filter&lt;/b&gt;&lt;/div&gt;Ferrite 120Ω @ 100MHz - 3A&lt;br&gt;+ 220µF Low-ESR&lt;br&gt;+ 100nF / 100pF" vertex="1">
+          <mxGeometry height="75" width="160" x="935" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="sa818" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;" value="SA818Pro-V (VHF)&lt;br&gt;&lt;i style=&quot;font-weight: normal;&quot;&gt;Alim: VSYS filtré (~1A TX)&lt;br&gt;Logique: 3.3V&lt;/i&gt;" vertex="1">
+          <mxGeometry height="75" width="155" x="1130" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="mosfet_hl" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;div&gt;&lt;b&gt;&lt;i&gt;N-MOSFET &lt;/i&gt;BSS138&lt;i&gt;&lt;br&gt;&lt;/i&gt;&lt;/b&gt;&lt;/div&gt;Open-drain H/L" vertex="1">
+          <mxGeometry height="55" width="140" x="960" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="tag_vsys_amp" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=11;" value="VSYS &lt;span style=&quot;font-weight: normal;&quot;&gt;(après Switch)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="26" width="130" x="1375" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="amp" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;Audio Amplifier&lt;br&gt;&lt;/b&gt;LM4871MX (Classe AB)&lt;br&gt;&lt;i&gt;Alim: VSYS&lt;/i&gt;&lt;div&gt;&lt;i&gt;Gain: 2&lt;/i&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="75" width="150" x="1365" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="mosfet_shdn" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;b&gt;N-MOSFET BSS138&lt;/b&gt;&lt;br&gt;&lt;i&gt;+ Pull-up 100kΩ VSYS&lt;/i&gt;" vertex="1">
+          <mxGeometry height="55" width="150" x="1365" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="pot_gain" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Trimmer 10kΩ&lt;br&gt;(PreGain Interne)" vertex="1">
+          <mxGeometry height="50" width="145" x="1545" y="348" as="geometry" />
+        </mxCell>
+        <mxCell id="spk" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;Haut-parleur&lt;br&gt;&lt;/b&gt;Visaton K50WP 2915&lt;br&gt;&lt;i&gt;2W - 8Ω (BTL)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="60" width="135" x="1555" y="227" as="geometry" />
+        </mxCell>
+        <mxCell id="ldo" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;" value="LDO 3.3V&lt;br&gt;&lt;span style=&quot;font-weight: normal;&quot;&gt;AP2112K-3.3&lt;br&gt;&lt;i&gt;VSYS → 3.3V (600mA)&lt;/i&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="130" x="745" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="ft231" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;USB-UART&lt;br&gt;&lt;/b&gt;FT231XS-R&lt;br&gt;&lt;i&gt;Alim: VBUS 5V&lt;br&gt;VCCIO = 3V3OUT&lt;/i&gt;" vertex="1">
+          <mxGeometry height="70" width="145" x="510" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="buf_uart" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;b&gt;Buffer Ioff UART0&lt;/b&gt;&lt;br&gt;SN74LVC2G125&lt;br&gt;&lt;i&gt;Alim: 3.3V (Anti-fuite)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="64" width="150" x="740" y="568" as="geometry" />
+        </mxCell>
+        <mxCell id="isp" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;JTAG Debugger&lt;/b&gt;&lt;div&gt;PG164100&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="135" x="745" y="648" as="geometry" />
+        </mxCell>
+        <mxCell id="btn_reset" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Bouton Reset&lt;/b&gt;&lt;br&gt;+ Pull-up 10kΩ&lt;br&gt;&lt;i&gt;+ BAT54&lt;/i&gt;" vertex="1">
+          <mxGeometry height="56" width="155" x="740" y="714" as="geometry" />
+        </mxCell>
+        <mxCell id="I7XPvwcIXt7v5peiqjuv-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;fontSize=11;" value="VSYS &lt;span style=&quot;font-weight: normal;&quot;&gt;(après Switch)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="26" width="130" x="555" y="799" as="geometry" />
+        </mxCell>
+        <mxCell id="vbat_adc" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="&lt;b&gt;Pont diviseur ADC&lt;br&gt;&lt;/b&gt;100kΩ / 100kΩ + 100nF" vertex="1">
+          <mxGeometry height="55" width="140" x="740" y="785" as="geometry" />
+        </mxCell>
+        <mxCell id="mcu" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" value="ATmega1284P-AU&lt;br&gt;&lt;i style=&quot;font-weight: normal;&quot;&gt;3.3V @ 8MHz (~10mA)&lt;br&gt;128Ko Flash&lt;/i&gt;&lt;div&gt;&lt;i style=&quot;font-weight: normal;&quot;&gt;4Ko EEPROM&lt;/i&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="105" width="160" x="1120" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="tag_3v3_oled" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontSize=11;" value="3.3V" vertex="1">
+          <mxGeometry height="26" width="55" x="1050" y="782" as="geometry" />
+        </mxCell>
+        <mxCell id="oled" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;OLED 128x64 I2C&lt;br&gt;&lt;/b&gt;SSD1306&lt;br&gt;&lt;i&gt;Alim: 3.3V (~25mA)&lt;/i&gt;" vertex="1">
+          <mxGeometry height="60" width="140" x="1130" y="765" as="geometry" />
+        </mxCell>
+        <mxCell id="xtal" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Quartz 8MHz&lt;/b&gt;" vertex="1">
+          <mxGeometry height="45" width="155" x="1420" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="btn_ptt" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Push Button&amp;nbsp;&lt;/b&gt;&lt;div&gt;TX / RX (PTT)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="45" width="155" x="1420" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="pot_ctcss" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Potentiomètre CTCSS&lt;/b&gt; (Canal)" vertex="1">
+          <mxGeometry height="45" width="155" x="1420" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="pot_vol" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;Potentiomètre Volume&lt;/b&gt;&lt;div&gt;(Step)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="45" width="155" x="1420" y="685" as="geometry" />
+        </mxCell>
+        <mxCell id="btns_nav" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;4x Boutons&amp;nbsp;&lt;/b&gt;&lt;div&gt;Haut/Bas/G/D&lt;/div&gt;" vertex="1">
+          <mxGeometry height="45" width="155" x="1420" y="750" as="geometry" />
+        </mxCell>
+        <mxCell id="e_batt_jst" edge="1" parent="1" source="batt" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#b85450;strokeWidth=2;" target="jst">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_jst_bms" edge="1" parent="1" source="jst" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#b85450;strokeWidth=2;" target="bms">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_bms_ptc" edge="1" parent="1" source="bms" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#b85450;strokeWidth=2;" target="ptc_vbat" value="VBAT">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_vbat_pp" edge="1" parent="1" source="ptc_vbat" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#b85450;strokeWidth=2;" target="powerpath" value="VBAT">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_vbat_tp" edge="1" parent="1" source="ptc_vbat" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#b85450;strokeWidth=2;startArrow=classic;startFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="tp4056" value="Charge (BAT)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="623" y="190" />
+              <mxPoint x="453" y="190" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_usb_ptc" edge="1" parent="1" source="usbc" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#d79b00;strokeWidth=2;" target="ptc_vbus" value="VBUS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_vbus_tp" edge="1" parent="1" source="ptc_vbus" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#d79b00;strokeWidth=2;exitX=1;exitY=0.5;entryX=0.5;entryY=1;" target="tp4056" value="5V">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="453" y="363" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_vbus_pp" edge="1" parent="1" source="ptc_vbus" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#d79b00;strokeWidth=2;exitX=1;exitY=0.5;entryX=0.5;entryY=1;" target="powerpath" value="VBUS 5V">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="623" y="363" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_pp_sw" edge="1" parent="1" source="powerpath" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#b85450;strokeWidth=2;" target="sw_onoff" value="VSYS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sw_ferrite" edge="1" parent="1" source="sw_onoff" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#b85450;strokeWidth=2;" target="ferrite" value="VSYS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ferrite_sa" edge="1" parent="1" source="ferrite" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#b85450;strokeWidth=2;" target="sa818" value="VSYS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sa_sma" edge="1" parent="1" source="sa818" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;strokeWidth=2;strokeColor=#82b366;" target="sma" value="RF 50Ω">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3v3_rc" edge="1" parent="1" source="tag_3v3_mic" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#9673a6;strokeWidth=2;" target="rc_mic">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_rc_mic" edge="1" parent="1" source="rc_mic" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#9673a6;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.77;entryY=0;" target="mic">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_mic_sa" edge="1" parent="1" source="mic" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.2;entryY=0;" target="sa818" value="MIC_IN">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1013" y="200" />
+              <mxPoint x="1161" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_sa_amp_af" edge="1" parent="1" source="sa818" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="amp" value="AF_OUT (AC)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_vsys_amp" edge="1" parent="1" source="tag_vsys_amp" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#b85450;strokeWidth=2;" target="amp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_shdn_amp" edge="1" parent="1" source="mosfet_shdn" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="amp" value="SHDN">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_gain_amp" edge="1" parent="1" source="pot_gain" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=0;entryX=0.82;entryY=1;" target="amp">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1618" y="318" />
+              <mxPoint x="1488" y="318" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_amp_spk" edge="1" parent="1" source="amp" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;strokeColor=#82b366;" target="spk" value="BTL +/-">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sw_ldo" edge="1" parent="1" source="sw_onoff" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#b85450;strokeWidth=2;" target="ldo" value="VSYS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ldo_buf" edge="1" parent="1" source="ldo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#9673a6;strokeWidth=2;exitX=0.5;exitY=1;entryX=0.47;entryY=0;" target="buf_uart">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ldo_mcu" edge="1" parent="1" source="ldo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#9673a6;strokeWidth=2;exitX=1;exitY=0.5;entryX=0;entryY=0.12;" target="mcu" value="3.3V">
+          <mxGeometry relative="1" x="-0.2984" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="910" y="375" />
+              <mxPoint x="910" y="557.6" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_usb_data" edge="1" parent="1" source="usbc" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;exitX=0.5;exitY=1;entryX=0;entryY=0.72;" target="ft231" value="D+ / D-">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="113" y="615" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_vbus_ft" edge="1" parent="1" source="ptc_vbus" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#d79b00;strokeWidth=2;exitX=0.5;exitY=1;entryX=0;entryY=0.28;" target="ft231" value="VBUS 5V">
+          <mxGeometry relative="1" x="0.0885" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ft_buf" edge="1" parent="1" source="ft231" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="buf_uart" value="TX/RX/DTR">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_buf_mcu" edge="1" parent="1" source="buf_uart" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.45;" target="mcu" value="UART0 + 100nF RESET">
+          <mxGeometry relative="1" x="0.1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="945" y="600" />
+              <mxPoint x="945" y="592" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_rst_mcu" edge="1" parent="1" source="btn_reset" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.78;" target="mcu" value="RESET">
+          <mxGeometry relative="1" x="-0.6178" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="995" y="742" />
+              <mxPoint x="995" y="627" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="I7XPvwcIXt7v5peiqjuv-3" edge="1" parent="1" source="I7XPvwcIXt7v5peiqjuv-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#b85450;strokeWidth=2;entryX=0;entryY=0.5;" target="vbat_adc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_adc_mcu" edge="1" parent="1" source="vbat_adc" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.5;entryX=0;entryY=0.92;" target="mcu" value="ADC (PA0)">
+          <mxGeometry relative="1" x="-0.5" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1025" y="812" />
+              <mxPoint x="1025" y="642" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_mcu_hl" edge="1" parent="1" source="mcu" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.08;exitY=0;entryX=0.5;entryY=1;" target="mosfet_hl" value="H/L (GPIO)">
+          <mxGeometry relative="1" x="0.1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1133" y="425" />
+              <mxPoint x="1030" y="425" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_hl_sa" edge="1" parent="1" source="mosfet_hl" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=0;entryX=0.10;entryY=1;" target="sa818" value="H/L (OD)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1030" y="320" />
+              <mxPoint x="1146" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_mcu_sa_uart" edge="1" parent="1" source="mcu" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;exitX=0.30;exitY=0;entryX=0.25;entryY=1;" target="sa818" value="UART1 (9600)">
+          <mxGeometry relative="1" x="-0.35" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_mcu_sa_gpio" edge="1" parent="1" source="mcu" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.56;exitY=0;entryX=0.52;entryY=1;" target="sa818" value="PTT, PD">
+          <mxGeometry relative="1" x="0.35" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_sa_audio_on" edge="1" parent="1" source="sa818" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;exitX=0.82;exitY=1;entryX=0.80;entryY=0;" target="mcu" value="AUDIO_ON">
+          <mxGeometry relative="1" x="0.15" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_mcu_shdn" edge="1" parent="1" source="mcu" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;exitX=0.96;exitY=0;entryX=0.5;entryY=1;" target="mosfet_shdn" value="AMP_EN (GPIO)">
+          <mxGeometry relative="1" x="0.15" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1274" y="425" />
+              <mxPoint x="1440" y="425" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_mcu_oled" edge="1" parent="1" source="mcu" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;startArrow=classic;startFill=1;" target="oled" value="I2C (SCL / SDA)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_3v3_oled" edge="1" parent="1" source="tag_3v3_oled" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#9673a6;strokeWidth=2;" target="oled">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_xtal_mcu" edge="1" parent="1" source="xtal" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.14;" target="mcu" value="XTAL1/2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ptt_mcu" edge="1" parent="1" source="btn_ptt" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.33;" target="mcu" value="GPIO">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1355" y="578" />
+              <mxPoint x="1355" y="580" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ctcss_mcu" edge="1" parent="1" source="pot_ctcss" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.52;" target="mcu" value="ADC">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1370" y="643" />
+              <mxPoint x="1370" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_vol_mcu" edge="1" parent="1" source="pot_vol" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.71;" target="mcu" value="ADC">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1355" y="708" />
+              <mxPoint x="1355" y="620" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_nav_mcu" edge="1" parent="1" source="btns_nav" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.88;" target="mcu" value="4x GPIO">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1335" y="773" />
+              <mxPoint x="1335" y="637" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bE8aTESJc9fvwb2HXdfR-1" edge="1" parent="1" source="isp" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=-0.004;entryY=0.626;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;" target="mcu">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="970" y="673" />
+              <mxPoint x="970" y="610.7" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bE8aTESJc9fvwb2HXdfR-4" edge="1" parent="1" source="bE8aTESJc9fvwb2HXdfR-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;startArrow=classic;startFill=1;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1300" y="837.5" />
+              <mxPoint x="1300" y="680" />
+            </Array>
+            <mxPoint x="1200.0000000000002" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bE8aTESJc9fvwb2HXdfR-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;RTC (extend)&lt;/b&gt;&lt;div&gt;Adafruit PCF8523&lt;/div&gt;" vertex="1">
+          <mxGeometry height="45" width="155" x="1417.5" y="815" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
