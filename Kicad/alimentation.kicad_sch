@@ -1169,156 +1169,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Switch:SW_SPST"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW"
-				(at 0 3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SW_SPST"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Single Pole Single Throw (SPST) switch"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "switch lever"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SW_SPST_0_0"
-				(circle
-					(center -2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.524 0.254) (xy 1.524 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SW_SPST_1_1"
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
@@ -6244,6 +6094,16 @@
 		)
 		(uuid "062d287b-e41f-49dc-a0e9-57f0c8911f84")
 	)
+	(text "OFF/ON"
+		(exclude_from_sim no)
+		(at 258.318 65.024 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0d81f79f-32a9-4a03-9371-02d453aeedf8")
+	)
 	(text "JP1 open -> limit 500mA (USB hub)\nJP1 close -> 790mA"
 		(exclude_from_sim no)
 		(at 72.644 157.734 0)
@@ -6348,16 +6208,6 @@
 			)
 		)
 		(uuid "87a89d4f-5122-4241-a044-04d37ceb32f2")
-	)
-	(text "OFF/ON"
-		(exclude_from_sim no)
-		(at 254 69.596 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "9cf9d5cf-5cbd-4f04-94e8-0de9db1df37c")
 	)
 	(text "BMS 1S"
 		(exclude_from_sim no)
@@ -6526,6 +6376,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0ea2f454-1c64-4313-9797-17aecc9fba7f")
+	)
+	(junction
+		(at 214.63 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0eb6b546-bc5d-4322-abb8-87177a8cdb40")
 	)
 	(junction
 		(at 240.03 60.96)
@@ -7014,16 +6870,6 @@
 			(type default)
 		)
 		(uuid "2f97d10f-63ab-4f0f-ab5e-10def409bbf5")
-	)
-	(wire
-		(pts
-			(xy 259.08 67.31) (xy 260.35 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "318a7c0b-d8ce-4f39-865a-b53ab188d4d2")
 	)
 	(wire
 		(pts
@@ -7907,7 +7753,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 67.31) (xy 240.03 67.31)
+			(xy 246.38 67.31) (xy 240.03 67.31)
 		)
 		(stroke
 			(width 0)
@@ -8034,6 +7880,16 @@
 			(type default)
 		)
 		(uuid "e62ff893-880a-488a-9d04-518bd5122406")
+	)
+	(wire
+		(pts
+			(xy 214.63 124.46) (xy 214.63 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8863772-ea47-4bfc-96eb-b1093f1de174")
 	)
 	(wire
 		(pts
@@ -8268,30 +8124,6 @@
 		(uuid "21424000-fd76-4fdf-96fa-e4c547dff7b7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 91.9457 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "GND"
-		(shape input)
-		(at 260.35 67.31 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2d9c8cad-4f7f-4340-865b-78a152c5da63")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 267.2057 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9383,6 +9215,30 @@
 			)
 		)
 	)
+	(global_label "SYS_PWR_SW"
+		(shape input)
+		(at 246.38 67.31 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f8e1c422-7b63-4501-ad6e-22d35f69107d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 261.4603 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(symbol
 		(lib_id "Device:C_Small")
 		(at 180.34 130.81 0)
@@ -9394,7 +9250,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0685e0ba-ba51-4e60-8a1d-aeee02d4c66d")
-		(property "Reference" "C17"
+		(property "Reference" "C18"
 			(at 180.594 129.032 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9449,6 +9305,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 180.34 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 180.34 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "74f78287-b5ff-4d1d-8b9e-74af9dcf588a")
 		)
@@ -9458,7 +9336,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "C17")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -9475,7 +9353,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0882f32d-8f0b-4a93-b813-11776a1659e5")
-		(property "Reference" "C20"
+		(property "Reference" "C21"
 			(at 262.128 52.832 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9530,6 +9408,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 261.62 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 261.62 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "bb9585f3-45bb-4ec9-b2f7-269b64359ad0")
 		)
@@ -9539,7 +9439,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "C20")
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -9556,7 +9456,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0d64f5c1-0b2b-4ea7-991b-d576e382f978")
-		(property "Reference" "R18"
+		(property "Reference" "R22"
 			(at 245.11 57.658 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9609,6 +9509,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 245.11 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 245.11 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fb2fd193-9d9a-4cac-b41a-d67cbf6c4a93")
 		)
@@ -9618,7 +9540,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R18")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -9635,7 +9557,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "11b9d8fa-15aa-40e9-ac00-1d3c1571dd58")
-		(property "Reference" "R9"
+		(property "Reference" "R13"
 			(at 78.74 55.372 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9688,6 +9610,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 78.74 53.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 78.74 53.34 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f2bc5807-1469-4752-ba05-958d1bed7024")
 		)
@@ -9697,7 +9641,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R9")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -9737,7 +9681,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "SOT23_DIO"
+		(property "Footprint" "talkiwalki_lib:SOT23_DIO"
 			(at 250.19 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -9763,6 +9707,28 @@
 		)
 		(property "Description" ""
 			(at 250.19 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey_Part_Number" "DMP2035U-7DICT-ND"
+			(at 250.19 59.69 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" "DMP2035U-7"
+			(at 250.19 59.69 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9822,7 +9788,7 @@
 				)
 			)
 		)
-		(property "Footprint" "USB4940-00-A_REVA:GCT_USB4940-00-A_REVA"
+		(property "Footprint" "talkiwalki_lib:GCT_USB4940-00-A_REVA"
 			(at 59.182 9.906 0)
 			(hide yes)
 			(show_name no)
@@ -9858,8 +9824,8 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/USB4940-00-A_Global_Connector_Technology.pdf"
-			(at 55.372 27.94 0)
+		(property "Digikey_Part_Number" "2073-USB4940-00-ACT-ND"
+			(at 57.15 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9867,11 +9833,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 			)
 		)
-		(property "DigiKey_Part_Number" "2073-USB4940-00-ACT-ND"
-			(at 57.15 22.86 0)
+		(property "Manufacturer_Product_Number" "USB4940-00-A"
+			(at 57.15 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9879,79 +9844,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Global Connector Technology"
-			(at 56.896 19.812 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "3.26mm"
-			(at 58.166 15.494 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "USB4940-00-A"
-			(at 58.166 17.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "PARTREV" "A"
-			(at 57.15 4.318 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/USB4940-00-A/Global+Connector+Technology/view-part/"
-			(at 54.102 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" "Manufacturer Recommendations"
-			(at 58.42 6.858 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
 			)
 		)
 		(pin "A7"
@@ -10022,7 +9914,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "24332ba5-7ed8-4d80-b6b4-d017d1054f5e")
-		(property "Reference" "R3"
+		(property "Reference" "R7"
 			(at 35.56 41.402 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10075,6 +9967,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 35.56 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 35.56 45.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3da4fa61-06cf-4e2a-a6c9-a076d563f1c0")
 		)
@@ -10084,7 +9998,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R3")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -10092,7 +10006,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 214.63 125.73 0)
+		(at 214.63 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10101,8 +10015,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "243c463b-2d90-48bc-8a8c-6ffd0cbe7dab")
-		(property "Reference" "#PWR010"
-			(at 214.63 129.54 0)
+		(property "Reference" "#PWR011"
+			(at 214.63 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10113,7 +10027,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 214.63 122.174 0)
+			(at 214.63 120.904 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10123,7 +10037,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 214.63 125.73 0)
+			(at 214.63 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10134,7 +10048,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 214.63 125.73 0)
+			(at 214.63 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10145,7 +10059,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 214.63 125.73 0)
+			(at 214.63 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10161,7 +10075,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#PWR010")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -10198,7 +10112,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
 			(at 57.15 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -10221,6 +10135,28 @@
 			)
 		)
 		(property "Description" "Jumper, 2-pole, open"
+			(at 57.15 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey_Part_Number" ""
+			(at 57.15 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
 			(at 57.15 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -10257,7 +10193,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2dc0faf8-593a-4e77-8fcf-f729d01e1e14")
-		(property "Reference" "R15"
+		(property "Reference" "R19"
 			(at 228.6 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10310,6 +10246,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 228.6 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 228.6 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b0ede3fd-dd44-4da8-aa3b-45275c7f9447")
 		)
@@ -10319,7 +10277,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R15")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -10389,7 +10347,18 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=K 2=A"
+		(property "Digikey_Part_Number" ""
+			(at 36.83 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
 			(at 36.83 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -10446,7 +10415,7 @@
 				)
 			)
 		)
-		(property "Footprint" "BAT54:SOT95P240X120-3N"
+		(property "Footprint" "talkiwalki_lib:SOT95P240X120-3N"
 			(at 91.44 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -10482,8 +10451,8 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/BAT54_Diotec.pdf"
-			(at 91.44 173.99 0)
+		(property "Digikey_Part_Number" "4878-BAT54CT-ND"
+			(at 91.44 173.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10491,11 +10460,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 			)
 		)
-		(property "DigiKey_Part_Number" "5245-BAT54CT-ND"
-			(at 91.44 173.99 0)
+		(property "Manufacturer_Product_Number" "BAT54"
+			(at 91.44 173.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10503,91 +10471,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Diotec"
-			(at 91.44 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "1.2mm"
-			(at 91.44 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "BAT54"
-			(at 91.44 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "PARTREV" "2025-04-24"
-			(at 91.44 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "SOT-23 Diotec"
-			(at 91.44 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/BAT54/Diotec/view-part/"
-			(at 91.44 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" "IPC-7351B"
-			(at 91.44 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
 			)
 		)
 		(pin "1"
@@ -10696,7 +10579,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4c3e58dd-a461-4f2a-9b6f-7b9e9deeb09c")
-		(property "Reference" "R14"
+		(property "Reference" "R18"
 			(at 199.136 58.674 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10749,6 +10632,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 201.93 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 201.93 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "560c3a61-d3fd-4f68-842f-4b7fe39b6bac")
 		)
@@ -10758,7 +10663,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R14")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -10775,7 +10680,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "53287853-59bb-44a1-bef8-f60d5a4262df")
-		(property "Reference" "C14"
+		(property "Reference" "C15"
 			(at 78.232 89.662 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10830,6 +10735,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 81.28 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 81.28 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c193aa0a-4c0d-411f-b862-d72d15105477")
 		)
@@ -10839,86 +10766,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "C14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Switch:SW_SPST")
-		(at 254 67.31 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "55b2a7d9-6965-41fc-b0ba-3215cd09440b")
-		(property "Reference" "SW6"
-			(at 254 62.484 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SW_SPST"
-			(at 254 64.516 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 254 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 254 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Single Pole Single Throw (SPST) switch"
-			(at 254 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ba04617f-01fa-425e-b88e-1c224a8a479b")
-		)
-		(pin "1"
-			(uuid "6fa833cc-0ab3-4ebd-a997-bdd473cbcd97")
-		)
-		(instances
-			(project "Talki-walki"
-				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "SW6")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -10936,7 +10784,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "56812a40-eeba-4219-9f8e-aa229092313d")
-		(property "Reference" "#FLG07"
+		(property "Reference" "#FLG03"
 			(at 125.73 69.215 0)
 			(hide yes)
 			(show_name no)
@@ -10996,7 +10844,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#FLG07")
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -11013,7 +10861,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e452a54-0080-4b2c-9d17-b07ae611a5a0")
-		(property "Reference" "R11"
+		(property "Reference" "R15"
 			(at 97.79 175.768 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11066,6 +10914,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 95.25 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 95.25 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cdf2b459-267d-4888-a157-533b25ac103c")
 		)
@@ -11075,7 +10945,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R11")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -11093,7 +10963,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5ffb5762-2195-47d8-bf24-887e49f6bfbb")
-		(property "Reference" "U5"
+		(property "Reference" "U9"
 			(at 200.66 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11113,7 +10983,7 @@
 				)
 			)
 		)
-		(property "Footprint" "AP2112K-3.3TRG1:SOT95P285X140-5N"
+		(property "Footprint" "talkiwalki_lib:SOT95P285X140-5N"
 			(at 200.66 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -11149,7 +11019,7 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/AP2112K-3.3TRG1_Diodes_Inc..pdf"
+		(property "Digikey_Part_Number" "AP2112K-3.3TRG1DICT-ND"
 			(at 200.66 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -11158,10 +11028,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 			)
 		)
-		(property "DigiKey_Part_Number" "AP2112K-3.3TRG1DICT-ND"
+		(property "Manufacturer_Product_Number" "AP2112K-3.3TRG1"
 			(at 200.66 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -11170,67 +11039,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Diodes Inc."
-			(at 200.66 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "AP2112K-3.3TRG1"
-			(at 200.66 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "PARTREV" "2-2"
-			(at 200.66 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "SOT-753 Diodes Inc."
-			(at 200.66 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/AP2112K-3.3TRG1/Diodes+Inc./view-part/"
-			(at 200.66 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
 			)
 		)
 		(pin "5"
@@ -11248,7 +11056,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "U5")
+					(reference "U9")
 					(unit 1)
 				)
 			)
@@ -11289,7 +11097,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SS34:DIOM7959X265N"
+		(property "Footprint" "talkiwalki_lib:DIOM7959X265N"
 			(at 215.9 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -11325,8 +11133,8 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/SS34_ON_Semiconductor.pdf"
-			(at 215.9 40.64 0)
+		(property "Digikey_Part_Number" "5399-SS34CT-ND"
+			(at 215.9 40.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11334,11 +11142,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 			)
 		)
-		(property "DigiKey_Part_Number" "1801-SS34CT-ND"
-			(at 215.9 40.64 0)
+		(property "Manufacturer_Product_Number" "SS34"
+			(at 215.9 40.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11346,103 +11153,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "ON Semiconductor"
-			(at 215.9 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "2.65mm"
-			(at 215.9 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "SS34"
-			(at 215.9 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "PARTREV" "31 Aug 2016"
-			(at 215.9 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "SMC-2 ON Semiconductor"
-			(at 215.9 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SNAPEDA_PACKAGE_ID" "36301"
-			(at 215.9 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/SS34/Onsemi/view-part/"
-			(at 215.9 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" "IPC-7351B"
-			(at 215.9 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
 			)
 		)
 		(pin "C"
@@ -11471,7 +11181,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "614c09cc-78cf-4e71-9e30-aa9085a09162")
-		(property "Reference" "R6"
+		(property "Reference" "R10"
 			(at 43.434 133.858 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11524,6 +11234,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 46.99 134.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 46.99 134.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "31df1085-0bb7-4d58-9c77-bf1566a907bc")
 		)
@@ -11533,7 +11265,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R6")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -11605,6 +11337,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 80.01 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 80.01 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b1683b0a-b1dd-499f-9a81-cf7414c28ff7")
 		)
@@ -11631,7 +11385,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "78974838-ae1c-40d9-9fa5-ad2b127fd4b7")
-		(property "Reference" "U4"
+		(property "Reference" "U8"
 			(at 147.32 50.546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11651,7 +11405,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DW01A:SOT95P280X145-6N"
+		(property "Footprint" "talkiwalki_lib:SOT95P280X145-6N"
 			(at 147.32 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -11687,7 +11441,7 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/DW01A_Fortune_Semiconductor.pdf"
+		(property "Digikey_Part_Number" "5399-DW01ACT-ND"
 			(at 147.32 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -11696,10 +11450,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Fortune Semiconductor"
+		(property "Manufacturer_Product_Number" "DW01A"
 			(at 147.32 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -11708,91 +11461,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "1.45mm"
-			(at 147.32 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "DW01A"
-			(at 147.32 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "PARTREV" "1.8"
-			(at 147.32 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "SOT-23-6 Fortune Semiconductor"
-			(at 147.32 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SNAPEDA_PACKAGE_ID" "103849"
-			(at 147.32 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/DW01A/Fortune+Semiconductor/view-part/"
-			(at 147.32 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" "IPC 7351B"
-			(at 147.32 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
 			)
 		)
 		(pin "2"
@@ -11816,7 +11484,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "U4")
+					(reference "U8")
 					(unit 1)
 				)
 			)
@@ -11833,7 +11501,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7928c035-a236-49d4-9527-b6b117fafa65")
-		(property "Reference" "R17"
+		(property "Reference" "R21"
 			(at 237.236 52.324 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11886,6 +11554,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 240.03 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 240.03 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f6b421a1-81a5-435b-ac0e-d67036443401")
 		)
@@ -11895,7 +11585,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R17")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -11965,7 +11655,18 @@
 				)
 			)
 		)
-		(property "Sim.Pins" "1=K 2=A"
+		(property "Digikey_Part_Number" ""
+			(at 86.36 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
 			(at 86.36 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -12002,7 +11703,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "83a05168-1d5d-4505-88fa-637dc5fde026")
-		(property "Reference" "R2"
+		(property "Reference" "R6"
 			(at 29.21 162.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12055,6 +11756,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 29.21 166.37 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 29.21 166.37 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "de9073fd-23cc-4aee-b714-7b70b7d24151")
 		)
@@ -12064,7 +11787,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R2")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -12081,7 +11804,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "866fee08-d0cc-494c-838c-d3e66b029f11")
-		(property "Reference" "#FLG05"
+		(property "Reference" "#FLG04"
 			(at 129.54 55.245 0)
 			(hide yes)
 			(show_name no)
@@ -12141,7 +11864,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#FLG05")
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -12178,7 +11901,7 @@
 				)
 			)
 		)
-		(property "Footprint" "FS8205A:SOP65P640X120-8N"
+		(property "Footprint" "talkiwalki_lib:SOP65P640X120-8N"
 			(at 169.418 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -12213,8 +11936,8 @@
 				)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheetsFS8205A-DS-17_EN.pdf"
-			(at 171.196 80.518 0)
+		(property "Digikey_Part_Number" "5272-FS8205ACT-ND"
+			(at 170.18 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12222,11 +11945,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Fortune Semiconductor"
-			(at 170.942 79.756 0)
+		(property "Manufacturer_Product_Number" "FS8205A"
+			(at 170.18 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12234,79 +11956,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "1.2mm"
-			(at 169.672 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "FS8205A"
-			(at 169.926 79.502 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "PARTREV" "1.7"
-			(at 169.926 80.518 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "Package"
-			(at 169.926 79.756 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/FS8205A/Fortune+Semiconductor/view-part/"
-			(at 170.18 80.518 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" "IPC 7351B"
-			(at 170.18 80.264 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
 			)
 		)
 		(pin "7"
@@ -12353,7 +12002,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8e256e99-a36d-455a-8421-2f3017cc845a")
-		(property "Reference" "C16"
+		(property "Reference" "C17"
 			(at 127.762 60.452 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12408,6 +12057,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 130.81 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 130.81 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2e943984-7ef5-473c-892c-8a625ac934f4")
 		)
@@ -12417,7 +12088,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "C16")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -12435,7 +12106,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "96672595-adde-474b-bab7-1ff9a4e1d555")
-		(property "Reference" "U2"
+		(property "Reference" "U6"
 			(at 57.15 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12455,7 +12126,7 @@
 				)
 			)
 		)
-		(property "Footprint" "USBLC6-2SC6:SOT95P280X145-6N"
+		(property "Footprint" "talkiwalki_lib:SOT95P280X145-6N"
 			(at 57.15 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -12491,7 +12162,7 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/USBLC6-2SC6_STMicroelectronics.pdf"
+		(property "Digikey_Part_Number" "497-5235-1-ND"
 			(at 57.15 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -12500,10 +12171,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 			)
 		)
-		(property "DigiKey_Part_Number" "497-5235-1-ND"
+		(property "Manufacturer_Product_Number" "USBLC6-2SC6"
 			(at 57.15 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -12512,67 +12182,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "STMicroelectronics"
-			(at 57.15 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "USBLC6-2SC6"
-			(at 57.15 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "PACKAGE" "SOT-23-6 STMicroelectronics"
-			(at 57.15 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "SOT-23-6 STMicroelectronics"
-			(at 57.15 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/USBLC6-2SC6/STMicroelectronics/view-part/"
-			(at 57.15 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
 			)
 		)
 		(pin "4"
@@ -12596,7 +12205,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "U2")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -12613,7 +12222,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a3b34d67-d8ca-4e3b-a6b6-65834f200127")
-		(property "Reference" "#FLG06"
+		(property "Reference" "#FLG07"
 			(at 261.62 45.085 0)
 			(hide yes)
 			(show_name no)
@@ -12673,7 +12282,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#FLG06")
+					(reference "#FLG07")
 					(unit 1)
 				)
 			)
@@ -12690,7 +12299,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a6415e18-568a-49d5-ba0f-ab71fe498783")
-		(property "Reference" "R5"
+		(property "Reference" "R9"
 			(at 43.942 128.016 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12743,6 +12352,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 46.99 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 46.99 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "10e53402-de26-48c0-b067-7f8ceabc192b")
 		)
@@ -12752,7 +12383,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R5")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -12825,6 +12456,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 130.81 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 130.81 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c916b076-ba02-4fa0-a875-900a047674bd")
 		)
@@ -12851,7 +12504,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aba72813-e6bb-4d9d-acd5-af548c903277")
-		(property "Reference" "R16"
+		(property "Reference" "R20"
 			(at 236.22 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12904,6 +12557,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 236.22 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 236.22 72.39 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ee8432ce-d7fe-4183-a1d7-be584257da5d")
 		)
@@ -12913,7 +12588,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R16")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -12983,6 +12658,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 140.97 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 140.97 40.64 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "af8f301a-ac34-4e39-b7ff-47266bb6d56c")
 		)
@@ -13009,7 +12706,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b33398e1-0c14-480c-b3fb-9fd01178d188")
-		(property "Reference" "U3"
+		(property "Reference" "U7"
 			(at 78.232 120.396 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13029,7 +12726,7 @@
 				)
 			)
 		)
-		(property "Footprint" "BQ24090DGQR:IC_XTR111AIDGQR"
+		(property "Footprint" "talkiwalki_lib:IC_XTR111AIDGQR"
 			(at 72.39 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -13065,7 +12762,7 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "http://www.ti.com/lit/gpn/bq24090"
+		(property "Digikey_Part_Number" "296-38875-1-ND"
 			(at 72.39 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -13074,10 +12771,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 			)
 		)
-		(property "DigiKey_Part_Number" "296-38875-1-ND"
+		(property "Manufacturer_Product_Number" "BQ24090DGQR"
 			(at 72.39 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -13086,55 +12782,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Texas Instruments"
-			(at 72.39 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "BQ24090DGQR"
-			(at 72.39 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "HVSSOP-10 Texas Instruments"
-			(at 72.39 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/BQ24090DGQR/Texas+Instruments/view-part/"
-			(at 72.39 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
 			)
 		)
 		(pin "1"
@@ -13170,7 +12817,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "U3")
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -13187,7 +12834,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b63be7af-becf-4437-8bd4-f02e934c7d7b")
-		(property "Reference" "R4"
+		(property "Reference" "R8"
 			(at 48.514 175.768 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13240,6 +12887,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 45.72 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 45.72 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "269fa14a-44c4-4d86-84fc-e25c3d5e93e6")
 		)
@@ -13249,7 +12918,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R4")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -13266,7 +12935,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b6f949bf-62fa-4c87-946b-772aadb9b51b")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR09"
 			(at 95.25 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -13326,7 +12995,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#PWR08")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -13343,7 +13012,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7c4ad84-7c10-4618-8901-4286c6ddbe46")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR08"
 			(at 45.72 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -13403,7 +13072,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#PWR07")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -13443,7 +13112,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOT23_DIO"
+		(property "Footprint" "talkiwalki_lib:SOT23_DIO"
 			(at 203.2 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -13468,6 +13137,28 @@
 			)
 		)
 		(property "Description" ""
+			(at 203.2 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey_Part_Number" "DMP2035U-7DICT-ND"
+			(at 203.2 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" "DMP2035U-7"
 			(at 203.2 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -13507,7 +13198,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b8663940-7151-4df4-8b43-c00090fce41b")
-		(property "Reference" "C18"
+		(property "Reference" "C19"
 			(at 214.884 130.302 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13562,6 +13253,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 214.63 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 214.63 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "7e66e110-0758-441b-b797-f4a6ffccdd71")
 		)
@@ -13571,7 +13284,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "C18")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -13588,7 +13301,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c3064a7a-a7d1-4669-a3b7-d8852f7ebd1c")
-		(property "Reference" "C19"
+		(property "Reference" "C20"
 			(at 228.092 78.232 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13643,6 +13356,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 232.41 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 232.41 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a07b8765-b99d-44bc-a02a-91f3fdc8c9e8")
 		)
@@ -13652,7 +13387,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "C19")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -13669,7 +13404,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c6d1e440-ab23-48cc-b7cf-e97fd5b7da28")
-		(property "Reference" "R10"
+		(property "Reference" "R14"
 			(at 78.74 162.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13722,6 +13457,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 78.74 166.37 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 78.74 166.37 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "23bebea0-d33a-4b8f-9449-b3e5cb302daa")
 		)
@@ -13731,7 +13488,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R10")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -13748,7 +13505,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c8f7dab0-2017-429a-a7ea-7949d70c6e56")
-		(property "Reference" "C13"
+		(property "Reference" "C14"
 			(at 28.702 129.032 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13803,6 +13560,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 31.75 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 31.75 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0c3e73d5-b4d8-4c00-aa31-6d3eec09b1ec")
 		)
@@ -13812,7 +13591,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "C13")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -13829,7 +13608,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d104165b-4b80-47c8-951a-b4582a37ca09")
-		(property "Reference" "R7"
+		(property "Reference" "R11"
 			(at 43.942 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13882,6 +13661,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 46.99 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 46.99 137.16 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dc2a47d0-649d-4222-a1a3-4bdf9626d381")
 		)
@@ -13891,7 +13692,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R7")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -13909,7 +13710,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dab5b667-4437-4cb2-8378-48dabc0b4098")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR010"
 			(at 175.26 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -13969,7 +13770,84 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#PWR09")
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 214.63 125.73 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "de193088-2e1d-4688-a121-7a36671c37e0")
+		(property "Reference" "#FLG06"
+			(at 216.535 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 220.726 123.698 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 214.63 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 214.63 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9c06b2b5-fd62-4648-957b-6e373e4577eb")
+		)
+		(instances
+			(project "Talki-walki"
+				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
+					(reference "#FLG06")
 					(unit 1)
 				)
 			)
@@ -13987,7 +13865,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "de75dc1a-4c5e-4efd-b250-1a63f7162f9a")
-		(property "Reference" "R13"
+		(property "Reference" "R17"
 			(at 166.37 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14040,6 +13918,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 166.37 57.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 166.37 57.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b2f521e2-6bfb-4524-afaf-ae34385e843c")
 		)
@@ -14049,7 +13949,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R13")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -14067,7 +13967,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e216c9a0-856f-4fbe-ae49-531daa6cecbf")
-		(property "Reference" "#FLG04"
+		(property "Reference" "#FLG05"
 			(at 175.26 43.815 0)
 			(hide yes)
 			(show_name no)
@@ -14127,7 +14027,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#FLG04")
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)
@@ -14145,7 +14045,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e57e4893-cbd4-4191-95f8-fbbe37622e60")
-		(property "Reference" "R12"
+		(property "Reference" "R16"
 			(at 124.46 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14198,6 +14098,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 124.46 57.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 124.46 57.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "acc87f81-6bac-422f-9f7b-c0690afa4dbc")
 		)
@@ -14207,7 +14129,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R12")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -14224,7 +14146,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e695b9b6-318a-4159-97cc-2287aed9f2c3")
-		(property "Reference" "R8"
+		(property "Reference" "R12"
 			(at 49.784 152.908 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14277,6 +14199,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 46.99 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 46.99 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4a95a491-d5ba-43d0-ae0d-6ccbc2939180")
 		)
@@ -14286,7 +14230,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R8")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -14323,7 +14267,7 @@
 				)
 			)
 		)
-		(property "Footprint" "BAT54:SOT95P240X120-3N"
+		(property "Footprint" "talkiwalki_lib:SOT95P240X120-3N"
 			(at 41.91 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -14359,8 +14303,8 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/BAT54_Diotec.pdf"
-			(at 41.91 173.99 0)
+		(property "Digikey_Part_Number" "4878-BAT54CT-ND"
+			(at 41.91 173.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14368,11 +14312,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
 			)
 		)
-		(property "DigiKey_Part_Number" "5245-BAT54CT-ND"
-			(at 41.91 173.99 0)
+		(property "Manufacturer_Product_Number" "BAT54"
+			(at 41.91 173.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14380,91 +14323,6 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify bottom)
-			)
-		)
-		(property "MANUFACTURER" "Diotec"
-			(at 41.91 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "1.2mm"
-			(at 41.91 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "MPN" "BAT54"
-			(at 41.91 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "PARTREV" "2025-04-24"
-			(at 41.91 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "Package" "SOT-23 Diotec"
-			(at 41.91 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/BAT54/Diotec/view-part/"
-			(at 41.91 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "STANDARD" "IPC-7351B"
-			(at 41.91 173.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
 			)
 		)
 		(pin "1"
@@ -14496,7 +14354,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f0b895c2-4881-4222-a2a0-f9d2881c1c81")
-		(property "Reference" "C15"
+		(property "Reference" "C16"
 			(at 91.694 137.922 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14551,6 +14409,28 @@
 				)
 			)
 		)
+		(property "Digikey_Part_Number" ""
+			(at 91.44 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" ""
+			(at 91.44 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "59d58dfb-14a5-49a7-8874-5bfcf9b3cfa6")
 		)
@@ -14560,7 +14440,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "C15")
+					(reference "C16")
 					(unit 1)
 				)
 			)
