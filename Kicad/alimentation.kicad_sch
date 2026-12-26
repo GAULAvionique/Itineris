@@ -5,189 +5,6 @@
 	(uuid "73abf861-4ba2-4ac9-b37a-29e37f388dd1")
 	(paper "A4")
 	(lib_symbols
-		(symbol "Connector:Conn_01x02_Socket"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x02_Socket"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x02, script generated"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x02_Socket_1_1"
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -0.508 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -2.54) (xy -0.508 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -0.508)
-					(mid -0.5058 0)
-					(end 0 0.508)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -3.048)
-					(mid -0.5058 -2.54)
-					(end 0 -2.032)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C_Small"
 			(pin_numbers
 				(hide yes)
@@ -1766,6 +1583,291 @@
 						)
 					)
 					(number "5"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "talkiwalki_lib:B2B-XH-A"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at -2.54 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "B2B-XH-A"
+				(at -2.54 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "B2B-XH-A:JST_B2B-XH-A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/B2B-XH-A_JST.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Description" "Connector Header Through Hole 2 position 0.098\" (2.50mm)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/B2B-XH-A_JST.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "DigiKey_Part_Number" "455-B2B-XH-A-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "JST Sales"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "7 mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "B2B-XH-A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "STANDARD" "Manufacturer Recommendations"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "B2B-XH-A_0_0"
+				(polyline
+					(pts
+						(xy -3.81 3.81) (xy -3.81 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 3.81) (xy -2.54 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -1.27) (xy -2.54 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.175 2.2225)
+					(end -1.5875 2.8575)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -3.175 -0.3175)
+					(end -1.5875 0.3175)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.54) (xy 3.81 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 5.08) (xy -2.54 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -2.54) (xy 3.81 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -6143,7 +6245,7 @@
 	)
 	(text "BATT-"
 		(exclude_from_sim no)
-		(at 127.254 43.434 0)
+		(at 135.382 45.466 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6237,19 +6339,6 @@
 		)
 		(uuid "a71f082d-1855-472d-8c5d-35c824b4e6d3")
 	)
-	(text "CHOISIR JST\nSELON CONN BATT"
-		(exclude_from_sim no)
-		(at 122.682 42.164 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
-			)
-			(justify right)
-		)
-		(uuid "aa353889-2be9-4838-9647-42fd55e3becb")
-	)
 	(text "VSYS_PRE"
 		(exclude_from_sim no)
 		(at 222.25 45.974 0)
@@ -6284,7 +6373,7 @@
 	)
 	(text "BATT+"
 		(exclude_from_sim no)
-		(at 127.254 40.64 0)
+		(at 135.382 38.354 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6438,6 +6527,12 @@
 		(uuid "71a797d6-b35c-4670-adb1-3419ae46199b")
 	)
 	(junction
+		(at 76.2 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "74176f51-0008-42ae-bd3b-d71abf585c5b")
+	)
+	(junction
 		(at 186.69 127)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6450,7 +6545,7 @@
 		(uuid "79863bd1-a9e8-47bf-960e-c4815530c390")
 	)
 	(junction
-		(at 85.09 40.64)
+		(at 86.36 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7b0b35c6-c4e6-4902-a5d3-a9422d433a10")
@@ -6773,7 +6868,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 40.64) (xy 86.36 40.64)
+			(xy 86.36 40.64) (xy 87.63 40.64)
 		)
 		(stroke
 			(width 0)
@@ -7173,7 +7268,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 40.64) (xy 85.09 40.64)
+			(xy 85.09 40.64) (xy 86.36 40.64)
 		)
 		(stroke
 			(width 0)
@@ -7440,6 +7535,16 @@
 			(type default)
 		)
 		(uuid "8b641657-051d-4e27-91be-a1e17f613f0a")
+	)
+	(wire
+		(pts
+			(xy 76.2 40.64) (xy 77.47 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c48611b-122b-4ea7-bef5-4799923d3d9f")
 	)
 	(wire
 		(pts
@@ -8137,7 +8242,7 @@
 	)
 	(global_label "VBUS_5V"
 		(shape input)
-		(at 86.36 40.64 0)
+		(at 87.63 40.64 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8147,7 +8252,7 @@
 		)
 		(uuid "2fa2debc-fdfd-4096-b4f8-335a414ed658")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 97.5095 40.64 0)
+			(at 98.7795 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9272,7 +9377,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 180.34 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -9305,7 +9410,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-3502-1-ND"
 			(at 180.34 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -9316,7 +9421,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CC0805KRX5R7BB106"
 			(at 180.34 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -9375,7 +9480,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 261.62 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -9408,7 +9513,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-1344-1-ND"
 			(at 261.62 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -9419,7 +9524,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CC0603KRX7R9BB104"
 			(at 261.62 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -9456,7 +9561,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0d64f5c1-0b2b-4ea7-991b-d576e382f978")
-		(property "Reference" "R22"
+		(property "Reference" "R24"
 			(at 245.11 57.658 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9476,7 +9581,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 245.11 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -9509,7 +9614,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-10.0KHRCT-ND"
 			(at 245.11 60.96 90)
 			(hide yes)
 			(show_name no)
@@ -9520,7 +9625,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "RC0603FR-0710KL"
 			(at 245.11 60.96 90)
 			(hide yes)
 			(show_name no)
@@ -9540,7 +9645,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R22")
+					(reference "R24")
 					(unit 1)
 				)
 			)
@@ -9557,7 +9662,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "11b9d8fa-15aa-40e9-ac00-1d3c1571dd58")
-		(property "Reference" "R13"
+		(property "Reference" "R15"
 			(at 78.74 55.372 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9577,7 +9682,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 78.74 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -9610,7 +9715,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-5.10KHRCT-ND"
 			(at 78.74 53.34 90)
 			(hide yes)
 			(show_name no)
@@ -9621,7 +9726,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "RC0603FR-075K1L"
 			(at 78.74 53.34 90)
 			(hide yes)
 			(show_name no)
@@ -9641,7 +9746,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R13")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -9914,7 +10019,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "24332ba5-7ed8-4d80-b6b4-d017d1054f5e")
-		(property "Reference" "R7"
+		(property "Reference" "R9"
 			(at 35.56 41.402 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9934,7 +10039,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 35.56 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -9967,7 +10072,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-5.10KHRCT-ND"
 			(at 35.56 45.72 90)
 			(hide yes)
 			(show_name no)
@@ -9978,7 +10083,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "RC0603FR-075K1L"
 			(at 35.56 45.72 90)
 			(hide yes)
 			(show_name no)
@@ -9998,7 +10103,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R7")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -10015,7 +10120,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "243c463b-2d90-48bc-8a8c-6ffd0cbe7dab")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR013"
 			(at 214.63 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -10075,7 +10180,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#PWR011")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -10092,7 +10197,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "28b6917b-eede-4003-a225-441fd8dc6ff5")
-		(property "Reference" "JP1"
+		(property "Reference" "JP3"
 			(at 57.15 154.686 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10176,7 +10281,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "JP1")
+					(reference "JP3")
 					(unit 1)
 				)
 			)
@@ -10193,7 +10298,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2dc0faf8-593a-4e77-8fcf-f729d01e1e14")
-		(property "Reference" "R19"
+		(property "Reference" "R21"
 			(at 228.6 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10213,7 +10318,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 228.6 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -10246,7 +10351,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "541-100KHCT-ND"
 			(at 228.6 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -10257,7 +10362,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CRCW0603100KFKEA"
 			(at 228.6 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -10277,7 +10382,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R19")
+					(reference "R21")
 					(unit 1)
 				)
 			)
@@ -10314,7 +10419,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 36.83 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -10347,7 +10452,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "160-1181-1-ND"
 			(at 36.83 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -10358,7 +10463,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "LTST-C190CKT"
 			(at 36.83 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -10493,7 +10598,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 85.09 40.64 0)
+		(at 86.36 40.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10502,8 +10607,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "43332210-cdca-4ac0-8038-68a029ee82e7")
-		(property "Reference" "#FLG02"
-			(at 85.09 38.735 0)
+		(property "Reference" "#FLG03"
+			(at 86.36 38.735 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10514,7 +10619,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 88.392 37.084 0)
+			(at 89.662 37.084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10524,7 +10629,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 85.09 40.64 0)
+			(at 86.36 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10535,7 +10640,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 40.64 0)
+			(at 86.36 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10546,7 +10651,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 85.09 40.64 0)
+			(at 86.36 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10562,7 +10667,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#FLG02")
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -10579,7 +10684,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4c3e58dd-a461-4f2a-9b6f-7b9e9deeb09c")
-		(property "Reference" "R18"
+		(property "Reference" "R20"
 			(at 199.136 58.674 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10599,7 +10704,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 201.93 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -10632,7 +10737,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-10.0KHRCT-ND"
 			(at 201.93 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -10643,7 +10748,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "RC0603FR-0710KL"
 			(at 201.93 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -10663,7 +10768,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R18")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -10702,7 +10807,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 81.28 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -10735,7 +10840,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-1344-1-ND"
 			(at 81.28 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -10746,7 +10851,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CC0603KRX7R9BB104"
 			(at 81.28 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -10784,7 +10889,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "56812a40-eeba-4219-9f8e-aa229092313d")
-		(property "Reference" "#FLG03"
+		(property "Reference" "#FLG04"
 			(at 125.73 69.215 0)
 			(hide yes)
 			(show_name no)
@@ -10844,7 +10949,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#FLG03")
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -10861,7 +10966,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e452a54-0080-4b2c-9d17-b07ae611a5a0")
-		(property "Reference" "R15"
+		(property "Reference" "R17"
 			(at 97.79 175.768 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10881,7 +10986,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 95.25 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -10914,7 +11019,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "541-100KHCT-ND"
 			(at 95.25 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -10925,7 +11030,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CRCW0603100KFKEA"
 			(at 95.25 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -10945,7 +11050,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R15")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -11181,7 +11286,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "614c09cc-78cf-4e71-9e30-aa9085a09162")
-		(property "Reference" "R10"
+		(property "Reference" "R12"
 			(at 43.434 133.858 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11201,7 +11306,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 46.99 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -11234,7 +11339,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "541-2.00KHCT-ND"
 			(at 46.99 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -11245,7 +11350,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CRCW06032K00FKEA"
 			(at 46.99 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -11265,7 +11370,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R10")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -11273,7 +11378,7 @@
 	)
 	(symbol
 		(lib_id "Device:Polyfuse")
-		(at 80.01 40.64 90)
+		(at 81.28 40.64 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11284,7 +11389,7 @@
 		(fields_autoplaced yes)
 		(uuid "73d491ea-83a6-4fca-89b8-94bbc7e4d6a1")
 		(property "Reference" "F1"
-			(at 80.01 34.29 90)
+			(at 81.28 34.29 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11294,7 +11399,7 @@
 			)
 		)
 		(property "Value" "2.5A"
-			(at 80.01 36.83 90)
+			(at 81.28 36.83 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11303,8 +11408,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 85.09 39.37 0)
+		(property "Footprint" "Fuse:Fuse_1812_4532Metric"
+			(at 86.36 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11316,7 +11421,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 40.64 0)
+			(at 81.28 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11327,7 +11432,7 @@
 			)
 		)
 		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
-			(at 80.01 40.64 0)
+			(at 81.28 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11337,8 +11442,8 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
-			(at 80.01 40.64 90)
+		(property "Digikey_Part_Number" "MF-MSMF250/16X-2CT-ND"
+			(at 81.28 40.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11348,8 +11453,8 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
-			(at 80.01 40.64 90)
+		(property "Manufacturer_Product_Number" "MF-MSMF250/16X-2"
+			(at 81.28 40.64 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11501,7 +11606,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7928c035-a236-49d4-9527-b6b117fafa65")
-		(property "Reference" "R21"
+		(property "Reference" "R23"
 			(at 237.236 52.324 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11521,7 +11626,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 240.03 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -11554,7 +11659,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "541-100KHCT-ND"
 			(at 240.03 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -11565,7 +11670,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CRCW0603100KFKEA"
 			(at 240.03 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -11585,7 +11690,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R21")
+					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -11622,7 +11727,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 86.36 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -11655,7 +11760,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "160-1646-1-ND"
 			(at 86.36 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -11666,7 +11771,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "LTST-C190TBKT"
 			(at 86.36 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -11693,6 +11798,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 76.2 40.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "826645d4-bc2a-4fc2-8406-0d08f9577fd2")
+		(property "Reference" "#FLG02"
+			(at 76.2 38.735 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 73.152 36.322 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 76.2 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 76.2 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "61039177-3ebc-47ef-8d72-06d4d60c85c6")
+		)
+		(instances
+			(project "Talki-walki"
+				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
+					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 29.21 166.37 90)
 		(unit 1)
@@ -11703,7 +11885,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "83a05168-1d5d-4505-88fa-637dc5fde026")
-		(property "Reference" "R6"
+		(property "Reference" "R8"
 			(at 29.21 162.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11723,7 +11905,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 29.21 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -11756,7 +11938,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-1.50KHRCT-ND"
 			(at 29.21 166.37 90)
 			(hide yes)
 			(show_name no)
@@ -11767,7 +11949,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "RC0603FR-071K5L"
 			(at 29.21 166.37 90)
 			(hide yes)
 			(show_name no)
@@ -11787,7 +11969,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R6")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -11804,7 +11986,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "866fee08-d0cc-494c-838c-d3e66b029f11")
-		(property "Reference" "#FLG04"
+		(property "Reference" "#FLG05"
 			(at 129.54 55.245 0)
 			(hide yes)
 			(show_name no)
@@ -11864,7 +12046,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#FLG04")
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)
@@ -12024,7 +12206,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 130.81 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -12057,7 +12239,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-1344-1-ND"
 			(at 130.81 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -12068,7 +12250,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CC0603KRX7R9BB104"
 			(at 130.81 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -12222,7 +12404,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a3b34d67-d8ca-4e3b-a6b6-65834f200127")
-		(property "Reference" "#FLG07"
+		(property "Reference" "#FLG08"
 			(at 261.62 45.085 0)
 			(hide yes)
 			(show_name no)
@@ -12282,7 +12464,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#FLG07")
+					(reference "#FLG08")
 					(unit 1)
 				)
 			)
@@ -12299,7 +12481,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a6415e18-568a-49d5-ba0f-ab71fe498783")
-		(property "Reference" "R9"
+		(property "Reference" "R11"
 			(at 43.942 128.016 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12319,7 +12501,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 46.99 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -12352,7 +12534,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-680HRCT-ND"
 			(at 46.99 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -12363,7 +12545,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "RC0603FR-07680RL"
 			(at 46.99 129.54 90)
 			(hide yes)
 			(show_name no)
@@ -12383,111 +12565,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x02_Socket")
-		(at 130.81 40.64 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "aa147e73-ad43-41b5-878e-4610e9569455")
-		(property "Reference" "J2"
-			(at 133.096 44.958 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x02_Socket"
-			(at 149.606 46.736 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 130.81 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 130.81 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 130.81 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey_Part_Number" ""
-			(at 130.81 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Product_Number" ""
-			(at 130.81 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c916b076-ba02-4fa0-a875-900a047674bd")
-		)
-		(pin "1"
-			(uuid "68257326-a5c8-477a-b48f-a1fee05015e9")
-		)
-		(instances
-			(project "Talki-walki"
-				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "J2")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -12504,7 +12582,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aba72813-e6bb-4d9d-acd5-af548c903277")
-		(property "Reference" "R20"
+		(property "Reference" "R22"
 			(at 236.22 68.58 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12524,7 +12602,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 236.22 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -12557,7 +12635,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "541-100KHCT-ND"
 			(at 236.22 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -12568,7 +12646,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CRCW0603100KFKEA"
 			(at 236.22 72.39 90)
 			(hide yes)
 			(show_name no)
@@ -12588,7 +12666,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R20")
+					(reference "R22")
 					(unit 1)
 				)
 			)
@@ -12625,7 +12703,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Fuse:Fuse_0603_1608Metric"
 			(at 140.97 42.418 90)
 			(hide yes)
 			(show_name no)
@@ -12658,7 +12736,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "478-2868-1-ND"
 			(at 140.97 40.64 90)
 			(hide yes)
 			(show_name no)
@@ -12669,7 +12747,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "F0603E3R00FSTR"
 			(at 140.97 40.64 90)
 			(hide yes)
 			(show_name no)
@@ -12834,7 +12912,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b63be7af-becf-4437-8bd4-f02e934c7d7b")
-		(property "Reference" "R8"
+		(property "Reference" "R10"
 			(at 48.514 175.768 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12854,7 +12932,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 45.72 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -12887,7 +12965,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "541-100KHCT-ND"
 			(at 45.72 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -12898,7 +12976,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CRCW0603100KFKEA"
 			(at 45.72 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -12918,7 +12996,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R8")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -12935,7 +13013,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b6f949bf-62fa-4c87-946b-772aadb9b51b")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR011"
 			(at 95.25 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -12995,7 +13073,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#PWR09")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -13012,7 +13090,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7c4ad84-7c10-4618-8901-4286c6ddbe46")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR010"
 			(at 45.72 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -13072,7 +13150,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#PWR08")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -13220,7 +13298,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 214.63 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -13253,7 +13331,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-3502-1-ND"
 			(at 214.63 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -13264,7 +13342,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CC0805KRX5R7BB106"
 			(at 214.63 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -13323,7 +13401,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 232.41 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -13356,7 +13434,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-1344-1-ND"
 			(at 232.41 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -13367,7 +13445,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CC0603KRX7R9BB104"
 			(at 232.41 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -13404,7 +13482,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c6d1e440-ab23-48cc-b7cf-e97fd5b7da28")
-		(property "Reference" "R14"
+		(property "Reference" "R16"
 			(at 78.74 162.56 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13424,7 +13502,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 78.74 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -13457,7 +13535,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-1.50KHRCT-ND"
 			(at 78.74 166.37 90)
 			(hide yes)
 			(show_name no)
@@ -13468,7 +13546,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "RC0603FR-071K5L"
 			(at 78.74 166.37 90)
 			(hide yes)
 			(show_name no)
@@ -13488,7 +13566,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R14")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -13527,7 +13605,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 31.75 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -13560,7 +13638,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "399-6929-1-ND"
 			(at 31.75 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -13571,7 +13649,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "C0805C105K3RACAUTO"
 			(at 31.75 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -13608,7 +13686,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d104165b-4b80-47c8-951a-b4582a37ca09")
-		(property "Reference" "R11"
+		(property "Reference" "R13"
 			(at 43.942 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13628,7 +13706,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 46.99 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -13661,7 +13739,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-10.0KHRCT-ND"
 			(at 46.99 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -13672,7 +13750,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "RC0603FR-0710KL"
 			(at 46.99 137.16 90)
 			(hide yes)
 			(show_name no)
@@ -13692,7 +13770,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R11")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -13710,7 +13788,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dab5b667-4437-4cb2-8378-48dabc0b4098")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR012"
 			(at 175.26 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -13770,7 +13848,198 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#PWR010")
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "talkiwalki_lib:B2B-XH-A")
+		(at 128.27 43.18 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ddd1fdcd-1c82-4b36-92c0-d2d660ff7d8c")
+		(property "Reference" "J2"
+			(at 123.19 40.6399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "B2B-XH-A"
+			(at 123.19 43.1799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "talkiwalki_lib:JST_B2B-XH-A"
+			(at 128.27 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/B2B-XH-A_JST.pdf"
+			(at 128.27 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "Connector Header Through Hole 2 position 0.098\" (2.50mm)"
+			(at 128.27 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/B2B-XH-A_JST.pdf"
+			(at 128.27 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DigiKey_Part_Number" "455-B2B-XH-A-ND"
+			(at 128.27 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "JST Sales"
+			(at 128.27 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7 mm"
+			(at 128.27 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "B2B-XH-A"
+			(at 128.27 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/"
+			(at 128.27 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 128.27 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Digikey_Part_Number" "455-B2B-XH-A-ND"
+			(at 128.27 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" "B2B-XH-A"
+			(at 128.27 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "1ebc607a-cc46-4bd4-bcb4-a1476b14ca42")
+		)
+		(pin "1"
+			(uuid "0f2a78d6-1434-4dde-b121-a2c25b07f105")
+		)
+		(instances
+			(project "Talki-walki"
+				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -13787,7 +14056,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "de193088-2e1d-4688-a121-7a36671c37e0")
-		(property "Reference" "#FLG06"
+		(property "Reference" "#FLG07"
 			(at 216.535 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -13847,7 +14116,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#FLG06")
+					(reference "#FLG07")
 					(unit 1)
 				)
 			)
@@ -13865,7 +14134,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "de75dc1a-4c5e-4efd-b250-1a63f7162f9a")
-		(property "Reference" "R17"
+		(property "Reference" "R19"
 			(at 166.37 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13885,7 +14154,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 166.37 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -13918,7 +14187,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-1.50KHRCT-ND"
 			(at 166.37 57.15 90)
 			(hide yes)
 			(show_name no)
@@ -13929,7 +14198,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "RC0603FR-071K5L"
 			(at 166.37 57.15 90)
 			(hide yes)
 			(show_name no)
@@ -13949,7 +14218,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R17")
+					(reference "R19")
 					(unit 1)
 				)
 			)
@@ -13967,7 +14236,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e216c9a0-856f-4fbe-ae49-531daa6cecbf")
-		(property "Reference" "#FLG05"
+		(property "Reference" "#FLG06"
 			(at 175.26 43.815 0)
 			(hide yes)
 			(show_name no)
@@ -14027,7 +14296,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#FLG05")
+					(reference "#FLG06")
 					(unit 1)
 				)
 			)
@@ -14045,7 +14314,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e57e4893-cbd4-4191-95f8-fbbe37622e60")
-		(property "Reference" "R16"
+		(property "Reference" "R18"
 			(at 124.46 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14065,7 +14334,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 124.46 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -14098,7 +14367,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-470HRCT-ND"
 			(at 124.46 57.15 90)
 			(hide yes)
 			(show_name no)
@@ -14109,7 +14378,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "RC0603FR-07470RL"
 			(at 124.46 57.15 90)
 			(hide yes)
 			(show_name no)
@@ -14129,7 +14398,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R16")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -14146,7 +14415,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e695b9b6-318a-4159-97cc-2287aed9f2c3")
-		(property "Reference" "R12"
+		(property "Reference" "R14"
 			(at 49.784 152.908 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14166,7 +14435,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 46.99 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -14199,7 +14468,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "541-100KHCT-ND"
 			(at 46.99 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -14210,7 +14479,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CRCW0603100KFKEA"
 			(at 46.99 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -14230,7 +14499,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "R12")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -14376,7 +14645,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 91.44 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -14409,7 +14678,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-3502-1-ND"
 			(at 91.44 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -14420,7 +14689,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CC0805KRX5R7BB106"
 			(at 91.44 139.7 0)
 			(hide yes)
 			(show_name no)

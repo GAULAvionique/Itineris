@@ -186,765 +186,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:Conn_01x02_Socket"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x02_Socket"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x02, script generated"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x02_Socket_1_1"
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -0.508 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -2.54) (xy -0.508 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -0.508)
-					(mid -0.5058 0)
-					(end 0 0.508)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -3.048)
-					(mid -0.5058 -2.54)
-					(end 0 -2.032)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Connector:Conn_01x04_Socket"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x04_Socket"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x04, script generated"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x04_Socket_1_1"
-				(polyline
-					(pts
-						(xy -1.27 2.54) (xy -0.508 2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -0.508 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -2.54) (xy -0.508 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -5.08) (xy -0.508 -5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 2.032)
-					(mid -0.5058 2.54)
-					(end 0 3.048)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -0.508)
-					(mid -0.5058 0)
-					(end 0 0.508)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -3.048)
-					(mid -0.5058 -2.54)
-					(end 0 -2.032)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -5.588)
-					(mid -0.5058 -5.08)
-					(end 0 -4.572)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Connector:Conn_01x05_Socket"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Conn_01x05_Socket"
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Generic connector, single row, 01x05, script generated"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_locked" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "connector"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Connector*:*_1x??_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Conn_01x05_Socket_1_1"
-				(polyline
-					(pts
-						(xy -1.27 5.08) (xy -0.508 5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 2.54) (xy -0.508 2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 0) (xy -0.508 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -2.54) (xy -0.508 -2.54)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -5.08) (xy -0.508 -5.08)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 4.572)
-					(mid -0.5058 5.08)
-					(end 0 5.588)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 2.032)
-					(mid -0.5058 2.54)
-					(end 0 3.048)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -0.508)
-					(mid -0.5058 0)
-					(end 0 0.508)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -3.048)
-					(mid -0.5058 -2.54)
-					(end 0 -2.032)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0 -5.588)
-					(mid -0.5058 -5.08)
-					(end 0 -4.572)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -5.08 5.08 0)
-					(length 3.81)
-					(name "Pin_1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 2.54 0)
-					(length 3.81)
-					(name "Pin_2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "Pin_3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -2.54 0)
-					(length 3.81)
-					(name "Pin_4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -5.08 0)
-					(length 3.81)
-					(name "Pin_5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C_Small"
 			(pin_numbers
 				(hide yes)
@@ -1611,219 +852,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R_Potentiometer_Trim"
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "RV"
-				(at -4.445 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "R_Potentiometer_Trim"
-				(at -2.54 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Trim-potentiometer"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Device" "R"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Type" "POT"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=r0 2=wiper 3=r1"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "resistor variable trimpot trimmer"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Potentiometer*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "R_Potentiometer_Trim_0_1"
-				(rectangle
-					(start 1.016 2.54)
-					(end -1.016 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.524 0.762) (xy 1.524 -0.762)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 1.524 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "R_Potentiometer_Trim_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 1.27)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 1.27)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 1.27)
-					(name "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R_Small"
 			(pin_numbers
 				(hide yes)
@@ -2089,172 +1117,6 @@
 					(at -5.08 -2.54 0)
 					(length 2.54)
 					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Jumper:Jumper_2_Open"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "JP"
-				(at 0 2.794 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "Jumper_2_Open"
-				(at 0 -2.286 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Jumper, 2-pole, open"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "Jumper SPST"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Jumper* TestPoint*2Pads* TestPoint*Bridge*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Jumper_2_Open_0_0"
-				(circle
-					(center -2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.032 0)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Jumper_2_Open_0_1"
-				(arc
-					(start -1.524 1.27)
-					(mid 0 1.778)
-					(end 1.524 1.27)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Jumper_2_Open_1_1"
-				(pin passive line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 2.54)
-					(name "B"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3078,6 +1940,2184 @@
 						(effects
 							(font
 								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "talkiwalki_lib:3314J-1-103E"
+			(body_styles demorgan)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 10.795 -3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "3314J-1-103E"
+				(at 10.795 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "POT_3314J"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "3314J-1-103E"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "3314J-1-103E"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "POT_3314J"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "3314J-1-103E_1_1"
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 6.35 0)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 0) (xy 6.985 1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.985 1.27) (xy 8.255 -1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 8.255 -1.27) (xy 9.525 1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 9.525 3.81) (xy 10.16 1.905)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 9.525 3.81) (xy 10.795 3.81)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 9.525 1.27) (xy 10.795 -1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 3.81) (xy 10.16 5.08)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.795 3.81) (xy 10.16 1.905)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.795 -1.27) (xy 12.065 1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.065 1.27) (xy 13.335 -1.27)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 13.335 -1.27) (xy 13.97 0)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 13.97 0) (xy 17.78 0)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at 0 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 10.16 7.62 270)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 20.32 0 180)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "3314J-1-103E_1_2"
+				(polyline
+					(pts
+						(xy -3.81 -9.525) (xy -1.905 -10.16)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -10.16) (xy -5.08 -10.16)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -10.795) (xy -3.81 -9.525)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -10.795) (xy -1.905 -10.16)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -8.255) (xy 1.27 -6.985)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -10.795) (xy 1.27 -9.525)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -13.335) (xy 1.27 -12.065)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -6.35) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -13.97) (xy -1.27 -13.335)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -17.78) (xy 0 -13.97)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -6.985) (xy 0 -6.35)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -9.525) (xy -1.27 -8.255)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -12.065) (xy -1.27 -10.795)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at 0 0 270)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -7.62 -10.16 0)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -20.32 90)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "talkiwalki_lib:B04B-PASK_LFSN"
+			(body_styles demorgan)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 8.89 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "B04B-PASK LFSN"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "CONN_B04B-PASK_JST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "B04B-PASK LFSN"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "B04B-PASK (LF)(SN)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CONN_B04B-PASK_JST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "B04B-PASK_LFSN_1_1"
+				(polyline
+					(pts
+						(xy 5.08 2.54) (xy 5.08 -10.16)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -10.16) (xy 12.7 -10.16)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 0) (xy 5.08 0)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 0) (xy 8.89 0.8467)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 0) (xy 8.89 -0.8467)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -2.54) (xy 5.08 -2.54)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -2.54) (xy 8.89 -1.6933)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -2.54) (xy 8.89 -3.3867)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -5.08) (xy 5.08 -5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -5.08) (xy 8.89 -4.2333)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -5.08) (xy 8.89 -5.9267)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -7.62) (xy 5.08 -7.62)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -7.62) (xy 8.89 -6.7733)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -7.62) (xy 8.89 -8.4667)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.7 2.54) (xy 5.08 2.54)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.7 -10.16) (xy 12.7 2.54)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at 0 0 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -5.08 0)
+					(length 5.08)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -7.62 0)
+					(length 5.08)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "B04B-PASK_LFSN_1_2"
+				(polyline
+					(pts
+						(xy 5.08 2.54) (xy 5.08 -10.16)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -10.16) (xy 12.7 -10.16)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 0) (xy 5.08 0)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 0) (xy 8.89 0.8467)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 0) (xy 8.89 -0.8467)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -2.54) (xy 5.08 -2.54)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -2.54) (xy 8.89 -1.6933)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -2.54) (xy 8.89 -3.3867)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -5.08) (xy 5.08 -5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -5.08) (xy 8.89 -4.2333)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -5.08) (xy 8.89 -5.9267)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -7.62) (xy 5.08 -7.62)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -7.62) (xy 8.89 -6.7733)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -7.62) (xy 8.89 -8.4667)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.7 2.54) (xy 5.08 2.54)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.7 -10.16) (xy 12.7 2.54)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at 0 0 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -5.08 0)
+					(length 5.08)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -7.62 0)
+					(length 5.08)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "talkiwalki_lib:B05B-PASK"
+			(body_styles demorgan)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 8.89 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "B05B-PASK"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "CONN_B05B-PASK_JST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "B05B-PASK"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "B05B-PASK"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CONN_B05B-PASK_JST"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "B05B-PASK_1_1"
+				(polyline
+					(pts
+						(xy 5.08 2.54) (xy 5.08 -12.7)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -12.7) (xy 12.7 -12.7)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 0) (xy 5.08 0)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 0) (xy 8.89 0.8467)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 0) (xy 8.89 -0.8467)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -2.54) (xy 5.08 -2.54)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -2.54) (xy 8.89 -1.6933)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -2.54) (xy 8.89 -3.3867)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -5.08) (xy 5.08 -5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -5.08) (xy 8.89 -4.2333)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -5.08) (xy 8.89 -5.9267)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -7.62) (xy 5.08 -7.62)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -7.62) (xy 8.89 -6.7733)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -7.62) (xy 8.89 -8.4667)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -10.16) (xy 5.08 -10.16)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -10.16) (xy 8.89 -9.3133)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -10.16) (xy 8.89 -11.0067)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.7 2.54) (xy 5.08 2.54)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.7 -12.7) (xy 12.7 2.54)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at 0 0 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -5.08 0)
+					(length 5.08)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -7.62 0)
+					(length 5.08)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -10.16 0)
+					(length 5.08)
+					(name "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "B05B-PASK_1_2"
+				(polyline
+					(pts
+						(xy 5.08 2.54) (xy 5.08 -12.7)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -12.7) (xy 12.7 -12.7)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 0) (xy 5.08 0)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 0) (xy 8.89 0.8467)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 0) (xy 8.89 -0.8467)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -2.54) (xy 5.08 -2.54)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -2.54) (xy 8.89 -1.6933)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -2.54) (xy 8.89 -3.3867)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -5.08) (xy 5.08 -5.08)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -5.08) (xy 8.89 -4.2333)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -5.08) (xy 8.89 -5.9267)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -7.62) (xy 5.08 -7.62)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -7.62) (xy 8.89 -6.7733)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -7.62) (xy 8.89 -8.4667)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -10.16) (xy 5.08 -10.16)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -10.16) (xy 8.89 -9.3133)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 -10.16) (xy 8.89 -11.0067)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.7 2.54) (xy 5.08 2.54)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.7 -12.7) (xy 12.7 2.54)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at 0 0 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -2.54 0)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -5.08 0)
+					(length 5.08)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -7.62 0)
+					(length 5.08)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 -10.16 0)
+					(length 5.08)
+					(name "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "talkiwalki_lib:B2B-XH-A"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at -2.54 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "B2B-XH-A"
+				(at -2.54 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "B2B-XH-A:JST_B2B-XH-A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/B2B-XH-A_JST.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Description" "Connector Header Through Hole 2 position 0.098\" (2.50mm)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/B2B-XH-A_JST.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "DigiKey_Part_Number" "455-B2B-XH-A-ND"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "JST Sales"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "7 mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "B2B-XH-A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "STANDARD" "Manufacturer Recommendations"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "B2B-XH-A_0_0"
+				(polyline
+					(pts
+						(xy -3.81 3.81) (xy -3.81 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 3.81) (xy -2.54 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -1.27) (xy -2.54 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.175 2.2225)
+					(end -1.5875 2.8575)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -3.175 -0.3175)
+					(end -1.5875 0.3175)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.54) (xy 3.81 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 5.08) (xy -2.54 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -2.54) (xy 3.81 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
 							)
 						)
 					)
@@ -4704,7 +5744,7 @@
 	)
 	(rectangle
 		(start 15.875 144.145)
-		(end 46.355 174.625)
+		(end 60.325 174.625)
 		(stroke
 			(width 0)
 			(type dash)
@@ -4728,7 +5768,7 @@
 	)
 	(rectangle
 		(start 92.075 110.49)
-		(end 138.43 149.225)
+		(end 143.51 140.335)
 		(stroke
 			(width 0)
 			(type dash)
@@ -4752,7 +5792,7 @@
 	)
 	(text "Address 0x3C"
 		(exclude_from_sim no)
-		(at 99.314 148.082 0)
+		(at 99.06 138.43 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4776,7 +5816,7 @@
 	)
 	(text "ADAFRUIT Link"
 		(exclude_from_sim no)
-		(at 38.862 173.482 0)
+		(at 52.832 173.482 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4811,7 +5851,7 @@
 	)
 	(text "SPEAKER -"
 		(exclude_from_sim no)
-		(at 256.032 43.434 0)
+		(at 263.652 43.18 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4856,7 +5896,7 @@
 	)
 	(text "MIC -"
 		(exclude_from_sim no)
-		(at 54.356 133.35 0)
+		(at 55.118 132.588 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4896,7 +5936,7 @@
 	)
 	(text "SPEAKER +"
 		(exclude_from_sim no)
-		(at 256.032 40.894 0)
+		(at 263.652 40.894 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4950,7 +5990,7 @@
 	)
 	(text "RTC (extend)"
 		(exclude_from_sim no)
-		(at 16.256 146.812 0)
+		(at 16.256 147.066 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -4986,7 +6026,7 @@
 	)
 	(text "Amazon link"
 		(exclude_from_sim no)
-		(at 131.826 148.082 0)
+		(at 136.652 138.43 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5022,7 +6062,7 @@
 	)
 	(text "MIC +"
 		(exclude_from_sim no)
-		(at 54.356 125.73 0)
+		(at 55.118 127 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5031,13 +6071,13 @@
 		(uuid "fe73aa67-eb9e-42e5-90b6-b0ad90b35742")
 	)
 	(junction
-		(at 104.14 135.89)
+		(at 104.14 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0929dd1d-eabd-4c8a-848d-449434d91fc0")
 	)
 	(junction
-		(at 127 133.35)
+		(at 127 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "12bbf0e4-a144-4322-953f-6d26d3d555a7")
@@ -5127,6 +6167,12 @@
 		(uuid "802109ed-c525-4299-846f-8d69b7800312")
 	)
 	(junction
+		(at 29.21 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "847893db-13bb-4dab-be91-bb2425ab724d")
+	)
+	(junction
 		(at 247.65 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5145,7 +6191,7 @@
 		(uuid "98f87f12-7ce0-497f-ab57-5c36b9345b65")
 	)
 	(junction
-		(at 49.53 123.19)
+		(at 45.72 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9aa0a7ed-049d-48b5-9a46-a7eb9b6ab8aa")
@@ -5163,22 +6209,10 @@
 		(uuid "a1478ff5-8760-445f-a5c4-07d489aa9ea4")
 	)
 	(junction
-		(at 120.65 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a7fe2ea7-0df8-4b2f-8a6f-3a0006541d13")
-	)
-	(junction
 		(at 46.99 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b22e0c91-8d77-49a0-b9cd-3f71729cdb45")
-	)
-	(junction
-		(at 120.65 140.97)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bd95600d-1981-4b83-8296-5ada19f0087e")
 	)
 	(junction
 		(at 30.48 123.19)
@@ -5191,12 +6225,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c6ea14c1-935f-4d49-9b7a-7d5dd00ee818")
-	)
-	(junction
-		(at 127 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c780cef0-9b24-4537-8b72-1b7f35d6c409")
 	)
 	(junction
 		(at 124.46 48.26)
@@ -5221,6 +6249,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ce9cf1a2-3be1-48ce-8325-b4303618aead")
+	)
+	(junction
+		(at 41.91 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d0692ff6-ef66-4ae0-8602-495c582d5cb0")
 	)
 	(junction
 		(at 36.83 58.42)
@@ -5252,12 +6286,6 @@
 		(color 0 0 0 0)
 		(uuid "ef318b8a-22a4-4021-889d-d8560651f245")
 	)
-	(junction
-		(at 114.3 138.43)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fe5e7886-c139-41c4-8a9f-2118441b9c55")
-	)
 	(no_connect
 		(at 105.41 73.66)
 		(uuid "23f60dd2-66ea-4b81-b399-35de3c4d9069")
@@ -5274,7 +6302,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 96.52) (xy 92.71 95.25)
+			(xy 99.06 100.33) (xy 99.06 99.06)
 		)
 		(stroke
 			(width 0)
@@ -5324,16 +6352,6 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 124.46) (xy 114.3 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b051298-f3de-4dfb-9241-96b7249f0477")
-	)
-	(wire
-		(pts
 			(xy 24.13 123.19) (xy 20.32 123.19)
 		)
 		(stroke
@@ -5344,7 +6362,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 133.35) (xy 104.14 135.89)
+			(xy 104.14 123.19) (xy 104.14 125.73)
 		)
 		(stroke
 			(width 0)
@@ -5434,7 +6452,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 116.84) (xy 127 118.11)
+			(xy 127 121.92) (xy 127 123.19)
 		)
 		(stroke
 			(width 0)
@@ -5454,7 +6472,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 162.56) (xy 38.1 162.56)
+			(xy 36.83 162.56) (xy 43.18 162.56)
 		)
 		(stroke
 			(width 0)
@@ -5544,7 +6562,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 95.25) (xy 76.2 95.25)
+			(xy 71.12 99.06) (xy 69.85 99.06)
 		)
 		(stroke
 			(width 0)
@@ -5574,7 +6592,7 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 133.35) (xy 104.14 133.35)
+			(xy 113.03 123.19) (xy 104.14 123.19)
 		)
 		(stroke
 			(width 0)
@@ -5614,7 +6632,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 153.67) (xy 36.83 154.94)
+			(xy 41.91 153.67) (xy 41.91 154.94)
 		)
 		(stroke
 			(width 0)
@@ -5634,13 +6652,23 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 95.25) (xy 91.44 95.25)
+			(xy 99.06 99.06) (xy 97.79 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "24ac91bf-c1da-4781-95bb-0485593a0ea9")
+	)
+	(wire
+		(pts
+			(xy 29.21 154.94) (xy 29.21 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24dcd704-09f1-49ba-896e-fe1543f6d23c")
 	)
 	(wire
 		(pts
@@ -5654,7 +6682,7 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 135.89) (xy 104.14 135.89)
+			(xy 102.87 125.73) (xy 104.14 125.73)
 		)
 		(stroke
 			(width 0)
@@ -5674,7 +6702,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 95.25) (xy 82.55 95.25)
+			(xy 77.47 99.06) (xy 76.2 99.06)
 		)
 		(stroke
 			(width 0)
@@ -5714,16 +6742,6 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 138.43) (xy 128.27 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "306d52b5-4d35-49e4-90d5-315c81f5d1d1")
-	)
-	(wire
-		(pts
 			(xy 240.03 59.69) (xy 240.03 60.96)
 		)
 		(stroke
@@ -5744,7 +6762,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 133.35) (xy 127 133.35)
+			(xy 118.11 123.19) (xy 127 123.19)
 		)
 		(stroke
 			(width 0)
@@ -5761,16 +6779,6 @@
 			(type default)
 		)
 		(uuid "345b4b3e-f3d4-4ce9-9651-5dffe55f008e")
-	)
-	(wire
-		(pts
-			(xy 120.65 118.11) (xy 127 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "35334fd4-3314-4175-bacc-7538d8f56352")
 	)
 	(wire
 		(pts
@@ -5864,16 +6872,6 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 118.11) (xy 120.65 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44dc130f-cf77-4264-aa94-b577a32f8dc5")
-	)
-	(wire
-		(pts
 			(xy 87.63 82.55) (xy 87.63 85.09)
 		)
 		(stroke
@@ -5884,7 +6882,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 130.81) (xy 49.53 132.08)
+			(xy 45.72 130.81) (xy 45.72 132.08)
 		)
 		(stroke
 			(width 0)
@@ -5901,16 +6899,6 @@
 			(type default)
 		)
 		(uuid "49e30a03-3485-4b78-a4de-d853f4e3c82c")
-	)
-	(wire
-		(pts
-			(xy 113.03 140.97) (xy 120.65 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d777dd1-34c4-47d7-9d81-d6234122aab5")
 	)
 	(wire
 		(pts
@@ -5934,7 +6922,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 40.64) (xy 243.84 40.64)
+			(xy 240.03 40.64) (xy 246.38 40.64)
 		)
 		(stroke
 			(width 0)
@@ -6004,6 +6992,16 @@
 	)
 	(wire
 		(pts
+			(xy 113.03 128.27) (xy 128.27 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "605d1f34-e36c-4546-a58b-6cf9900e0b1a")
+	)
+	(wire
+		(pts
 			(xy 134.62 55.88) (xy 134.62 54.61)
 		)
 		(stroke
@@ -6021,16 +7019,6 @@
 			(type default)
 		)
 		(uuid "61974a24-9c78-4331-a769-8c61034b6c55")
-	)
-	(wire
-		(pts
-			(xy 113.03 138.43) (xy 114.3 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "61a9d6cf-28d0-4da1-b053-c1291f40c612")
 	)
 	(wire
 		(pts
@@ -6064,7 +7052,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 154.94) (xy 38.1 154.94)
+			(xy 41.91 154.94) (xy 43.18 154.94)
 		)
 		(stroke
 			(width 0)
@@ -6101,16 +7089,6 @@
 			(type default)
 		)
 		(uuid "71030624-4420-4a97-bb12-9bf6081c0239")
-	)
-	(wire
-		(pts
-			(xy 120.65 119.38) (xy 120.65 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "727a10de-a02f-426d-bfff-f7610df54a59")
 	)
 	(wire
 		(pts
@@ -6184,7 +7162,7 @@
 	)
 	(wire
 		(pts
-			(xy 238.76 43.18) (xy 243.84 43.18)
+			(xy 238.76 43.18) (xy 246.38 43.18)
 		)
 		(stroke
 			(width 0)
@@ -6204,7 +7182,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 133.35) (xy 127 133.35)
+			(xy 128.27 123.19) (xy 127 123.19)
 		)
 		(stroke
 			(width 0)
@@ -6224,26 +7202,6 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 124.46) (xy 120.65 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80501dea-59ad-47e0-af2a-2988100806a1")
-	)
-	(wire
-		(pts
-			(xy 120.65 137.16) (xy 120.65 140.97)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8104b126-5f5b-478e-af26-206cd4c73438")
-	)
-	(wire
-		(pts
 			(xy 123.19 48.26) (xy 124.46 48.26)
 		)
 		(stroke
@@ -6254,17 +7212,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 137.16) (xy 114.3 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "83acbbfa-fac7-4c49-8bbd-05684d61c128")
-	)
-	(wire
-		(pts
-			(xy 36.83 157.48) (xy 38.1 157.48)
+			(xy 27.94 157.48) (xy 43.18 157.48)
 		)
 		(stroke
 			(width 0)
@@ -6314,13 +7262,23 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 123.19) (xy 49.53 128.27)
+			(xy 45.72 123.19) (xy 45.72 128.27)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "8a50e911-c330-47af-8cc3-a4c1e0832e82")
+	)
+	(wire
+		(pts
+			(xy 35.56 154.94) (xy 41.91 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9426e810-dbdb-4573-a40c-38e7b5dead0b")
 	)
 	(wire
 		(pts
@@ -6344,7 +7302,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 128.27) (xy 49.53 128.27)
+			(xy 46.99 128.27) (xy 45.72 128.27)
 		)
 		(stroke
 			(width 0)
@@ -6394,23 +7352,13 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 160.02) (xy 38.1 160.02)
+			(xy 36.83 160.02) (xy 43.18 160.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "a6d45029-a0a0-4cfb-a254-320bde2c9ddb")
-	)
-	(wire
-		(pts
-			(xy 114.3 119.38) (xy 114.3 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a7e5b948-9def-47b6-baa4-3ede763e060a")
 	)
 	(wire
 		(pts
@@ -6454,13 +7402,23 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 130.81) (xy 50.8 130.81)
+			(xy 45.72 130.81) (xy 46.99 130.81)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "b498e8f7-4d63-4abd-a188-c0807b858ff8")
+	)
+	(wire
+		(pts
+			(xy 30.48 154.94) (xy 29.21 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b544672b-bbe9-4700-b55a-8caba9ff3371")
 	)
 	(wire
 		(pts
@@ -6541,16 +7499,6 @@
 			(type default)
 		)
 		(uuid "c127abf2-3528-413a-81d1-472be4522b75")
-	)
-	(wire
-		(pts
-			(xy 127 133.35) (xy 127 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c70c406f-8b68-4d88-9d09-d6cdf263305a")
 	)
 	(wire
 		(pts
@@ -6654,7 +7602,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 165.1) (xy 38.1 165.1)
+			(xy 36.83 165.1) (xy 43.18 165.1)
 		)
 		(stroke
 			(width 0)
@@ -6764,7 +7712,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 135.89) (xy 128.27 135.89)
+			(xy 104.14 125.73) (xy 128.27 125.73)
 		)
 		(stroke
 			(width 0)
@@ -6844,7 +7792,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 140.97) (xy 128.27 140.97)
+			(xy 113.03 130.81) (xy 128.27 130.81)
 		)
 		(stroke
 			(width 0)
@@ -6924,7 +7872,7 @@
 			)
 		)
 	)
-	(global_label "OLED_I2Cx_SDA"
+	(global_label "PERIPH_I2Cx_SDA"
 		(shape input)
 		(at 36.83 160.02 180)
 		(fields_autoplaced yes)
@@ -6936,7 +7884,7 @@
 		)
 		(uuid "083a55a1-574d-41ff-91bb-c1d95ebeed39")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 19.4515 160.02 0)
+			(at 17.3348 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6948,9 +7896,9 @@
 			)
 		)
 	)
-	(global_label "OLED_I2Cx_SCL"
+	(global_label "PERIPH_I2Cx_SCL"
 		(shape input)
-		(at 113.03 138.43 180)
+		(at 113.03 128.27 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6960,7 +7908,7 @@
 		)
 		(uuid "1b9fbc24-dc07-4112-b58c-c3b7cc910040")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 95.712 138.43 0)
+			(at 93.5953 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6972,9 +7920,9 @@
 			)
 		)
 	)
-	(global_label "OLED_I2Cx_SDA"
+	(global_label "PERIPH_I2Cx_SDA"
 		(shape input)
-		(at 113.03 140.97 180)
+		(at 113.03 130.81 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6984,7 +7932,7 @@
 		)
 		(uuid "25195487-daa1-4002-8032-9c8440da3ab5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 95.6515 140.97 0)
+			(at 93.5348 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7092,7 +8040,7 @@
 			)
 		)
 	)
-	(global_label "OLED_I2Cx_SCL"
+	(global_label "PERIPH_I2Cx_SCL"
 		(shape input)
 		(at 36.83 162.56 180)
 		(fields_autoplaced yes)
@@ -7104,7 +8052,7 @@
 		)
 		(uuid "34d148f8-b8a3-428c-897a-e783cf63bd1a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 19.512 162.56 0)
+			(at 17.3953 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7142,7 +8090,7 @@
 	)
 	(global_label "SA818_AF_OUT"
 		(shape input)
-		(at 76.2 95.25 180)
+		(at 69.85 99.06 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7152,7 +8100,7 @@
 		)
 		(uuid "37b01b7d-cee3-4130-b9a2-12d74a4f0111")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 59.5472 95.25 0)
+			(at 53.1972 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7334,7 +8282,7 @@
 	)
 	(global_label "GND"
 		(shape input)
-		(at 36.83 157.48 180)
+		(at 27.94 157.48 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7344,7 +8292,7 @@
 		)
 		(uuid "6b8aea15-6fc9-4499-b1ff-289942862aa3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 29.9743 157.48 0)
+			(at 21.0843 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7454,7 +8402,7 @@
 	)
 	(global_label "GND"
 		(shape input)
-		(at 49.53 132.08 270)
+		(at 45.72 132.08 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7464,7 +8412,7 @@
 		)
 		(uuid "9bf5361a-0f44-4415-a3af-968e4def9454")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 49.53 138.9357 90)
+			(at 45.72 138.9357 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7694,7 +8642,7 @@
 	)
 	(global_label "GND"
 		(shape input)
-		(at 102.87 135.89 180)
+		(at 102.87 125.73 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7704,7 +8652,7 @@
 		)
 		(uuid "d85b14fd-efc4-45f8-a564-41f736166549")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 96.0143 135.89 0)
+			(at 96.0143 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7814,7 +8762,7 @@
 	)
 	(global_label "GND"
 		(shape input)
-		(at 92.71 96.52 270)
+		(at 99.06 100.33 270)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7824,7 +8772,7 @@
 		)
 		(uuid "f10160fd-07ba-4491-9dd5-71436aa83c6e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 92.71 103.3757 90)
+			(at 99.06 107.1857 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7866,9 +8814,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
 		(dnp yes)
 		(uuid "0e241058-b87b-40cb-9c2a-7ac05c8ca2ab")
 		(property "Reference" "MK1"
@@ -7965,108 +8913,6 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 114.3 121.92 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0e7f7486-6c81-4a8a-b631-b7fe6d223b7c")
-		(property "Reference" "R28"
-			(at 117.094 120.904 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 117.348 122.682 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 114.3 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 114.3 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 114.3 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey_Part_Number" ""
-			(at 114.3 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Product_Number" ""
-			(at 114.3 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "22af98fb-1c65-4c49-af2d-484a52cacc37")
-		)
-		(pin "2"
-			(uuid "b62ae3dc-d2be-4398-8b07-ff7539f6a74b")
-		)
-		(instances
-			(project "Talki-walki"
-				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "R28")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
 		(at 68.58 44.45 0)
 		(mirror y)
 		(unit 1)
@@ -8077,7 +8923,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1a50765f-6adc-4454-a02c-3cb2f42c2b98")
-		(property "Reference" "R26"
+		(property "Reference" "R28"
 			(at 71.374 43.434 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8097,7 +8943,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 68.58 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -8130,7 +8976,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "541-100KHCT-ND"
 			(at 68.58 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -8141,7 +8987,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CRCW0603100KFKEA"
 			(at 68.58 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -8161,7 +9007,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "R26")
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -8169,7 +9015,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 107.95 133.35 270)
+		(at 115.57 123.19 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8178,8 +9024,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "20e884c7-263d-4906-b8d0-407c26e581fd")
-		(property "Reference" "C31"
-			(at 106.934 130.048 90)
+		(property "Reference" "C33"
+			(at 114.554 121.92 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8190,7 +9036,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 106.934 132.08 90)
+			(at 122.682 121.92 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8200,8 +9046,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 107.95 133.35 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 115.57 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8212,7 +9058,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 107.95 133.35 0)
+			(at 115.57 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8223,7 +9069,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 97.79 133.35 0)
+			(at 105.41 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8233,8 +9079,8 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
-			(at 107.95 133.35 90)
+		(property "Digikey_Part_Number" "311-1344-1-ND"
+			(at 115.57 123.19 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8244,8 +9090,8 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
-			(at 107.95 133.35 90)
+		(property "Manufacturer_Product_Number" "CC0603KRX7R9BB104"
+			(at 115.57 123.19 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8264,7 +9110,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "C31")
+					(reference "C33")
 					(unit 1)
 				)
 			)
@@ -8391,7 +9237,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "22c55cff-c9cc-46a1-ad94-a46e89b82f95")
-		(property "Reference" "R25"
+		(property "Reference" "R27"
 			(at 66.04 72.898 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8411,7 +9257,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 66.04 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -8444,7 +9290,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-1.50KHRCT-ND"
 			(at 66.04 71.12 90)
 			(hide yes)
 			(show_name no)
@@ -8455,7 +9301,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "RC0603FR-071K5L"
 			(at 66.04 71.12 90)
 			(hide yes)
 			(show_name no)
@@ -8475,114 +9321,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "R25")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Potentiometer_Trim")
-		(at 87.63 95.25 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "22fd658c-92ed-4141-b6fc-639921d071de")
-		(property "Reference" "RV1"
-			(at 85.598 97.79 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 85.598 99.822 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 87.63 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.63 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Trim-potentiometer"
-			(at 87.63 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey_Part_Number" ""
-			(at 87.63 95.25 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Product_Number" ""
-			(at 87.63 95.25 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "5db630b7-608a-4fb7-a4be-b0ed90eec683")
-		)
-		(pin "2"
-			(uuid "bd298ccd-f57b-4553-a58f-aa03c219c3d1")
-		)
-		(pin "1"
-			(uuid "81e50a31-f9ee-4446-bdad-df76d3ff3e48")
-		)
-		(instances
-			(project "Talki-walki"
-				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "RV1")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -8599,7 +9338,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4401fc38-46af-40a1-bdbd-b348353a49fa")
-		(property "Reference" "C27"
+		(property "Reference" "C28"
 			(at 61.722 118.364 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8621,7 +9360,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 59.69 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -8654,7 +9393,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "399-6929-1-ND"
 			(at 59.69 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -8665,7 +9404,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "C0805C105K3RACAUTO"
 			(at 59.69 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -8685,7 +9424,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "C27")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -8703,7 +9442,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "456a795d-2a12-4f20-9e8b-0dfd3408da1d")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR016"
 			(at 68.58 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -8763,15 +9502,16 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "#PWR014")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Jumper:Jumper_2_Open")
-		(at 120.65 132.08 90)
+		(lib_id "talkiwalki_lib:3314J-1-103E")
+		(at 97.79 99.06 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8779,29 +9519,53 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "464b338a-77e9-4509-97a4-e79a1a30043b")
-		(property "Reference" "JP3"
-			(at 123.19 125.984 90)
+		(uuid "4ccbab99-0fd4-4cb5-b111-b754e833f1d6")
+		(property "Reference" "RV1"
+			(at 87.376 101.854 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "3314J-1-103E"
+			(at 87.376 104.394 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "talkiwalki_lib:POT_3314J"
+			(at 97.79 99.06 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+					(italic yes)
 				)
 			)
 		)
-		(property "Value" "Jumper_2_Open"
-			(at 128.778 128.016 90)
+		(property "Datasheet" "3314J-1-103E"
+			(at 97.79 99.06 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+					(italic yes)
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 120.65 132.08 0)
+		(property "Description" ""
+			(at 97.79 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8811,8 +9575,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 120.65 132.08 0)
+		(property "Digikey_Part_Number" "3314J-103ECT-ND"
+			(at 97.79 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8822,30 +9586,8 @@
 				)
 			)
 		)
-		(property "Description" "Jumper, 2-pole, open"
-			(at 120.65 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey_Part_Number" ""
-			(at 120.65 132.08 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Product_Number" ""
-			(at 120.65 132.08 90)
+		(property "Manufacturer_Product_Number" "3314J-1-103E"
+			(at 97.79 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8856,118 +9598,18 @@
 			)
 		)
 		(pin "1"
-			(uuid "0a4979da-dc54-44ee-b195-8e01e368182e")
+			(uuid "cb3f13f0-e126-444d-a41b-eeee6912c441")
 		)
 		(pin "2"
-			(uuid "42585e28-9d94-4e8e-b304-a3c692a8f460")
+			(uuid "b9694e10-447b-4721-be85-f3406df64d84")
+		)
+		(pin "3"
+			(uuid "c642f0f3-e65a-4e2d-ab0d-632c6c0b0890")
 		)
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "JP3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x02_Socket")
-		(at 248.92 40.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4bf1e305-03fd-4db9-8770-6b63c5cd1f8f")
-		(property "Reference" "J8"
-			(at 241.046 36.068 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x02_Socket"
-			(at 240.792 37.846 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 248.92 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 248.92 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 248.92 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey_Part_Number" ""
-			(at 248.92 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Product_Number" ""
-			(at 248.92 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ad04b88d-9f08-4295-bcff-4b1c3a30b223")
-		)
-		(pin "1"
-			(uuid "9c1df006-87f1-4f01-b6eb-19f80cfe8c9a")
-		)
-		(instances
-			(project "Talki-walki"
-				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "J8")
+					(reference "RV1")
 					(unit 1)
 				)
 			)
@@ -8984,7 +9626,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4e7822b5-b560-43ff-bf38-a074a5516324")
-		(property "Reference" "C30"
+		(property "Reference" "C31"
 			(at 88.138 85.852 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9006,7 +9648,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 87.63 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -9039,7 +9681,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-1344-1-ND"
 			(at 87.63 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -9050,7 +9692,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CC0603KRX7R9BB104"
 			(at 87.63 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -9070,7 +9712,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "C30")
+					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -9107,7 +9749,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 129.54 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -9140,7 +9782,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "A103738CT-ND"
 			(at 129.54 48.26 90)
 			(hide yes)
 			(show_name no)
@@ -9151,7 +9793,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "FIXED IND 56NH 600MA 310 MOHM"
 			(at 129.54 48.26 90)
 			(hide yes)
 			(show_name no)
@@ -9179,7 +9821,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 36.83 153.67 0)
+		(at 41.91 153.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9188,8 +9830,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6811943c-5b1b-4726-95ae-d873f4db9beb")
-		(property "Reference" "#PWR013"
-			(at 36.83 157.48 0)
+		(property "Reference" "#PWR015"
+			(at 41.91 157.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9200,7 +9842,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 36.83 150.114 0)
+			(at 41.91 150.114 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9210,7 +9852,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 36.83 153.67 0)
+			(at 41.91 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9221,7 +9863,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 36.83 153.67 0)
+			(at 41.91 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9232,7 +9874,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 36.83 153.67 0)
+			(at 41.91 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9248,7 +9890,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "#PWR013")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -9256,7 +9898,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 127 116.84 0)
+		(at 127 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9265,8 +9907,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "68e32ee6-802e-4f00-806f-89e31d6ce24e")
-		(property "Reference" "#PWR015"
-			(at 127 120.65 0)
+		(property "Reference" "#PWR017"
+			(at 127 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9277,7 +9919,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 127 113.284 0)
+			(at 127 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9287,7 +9929,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 127 116.84 0)
+			(at 127 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9298,7 +9940,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 116.84 0)
+			(at 127 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9309,7 +9951,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 127 116.84 0)
+			(at 127 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9325,217 +9967,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "#PWR015")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Jumper:Jumper_2_Open")
-		(at 114.3 132.08 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "69ae81f6-4bf0-4088-bf1e-3ac285947457")
-		(property "Reference" "JP2"
-			(at 111.506 125.73 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Jumper_2_Open"
-			(at 105.918 127.508 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 114.3 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 114.3 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Jumper, 2-pole, open"
-			(at 114.3 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey_Part_Number" ""
-			(at 114.3 132.08 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Product_Number" ""
-			(at 114.3 132.08 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "126116a1-ba63-4130-aa25-a6d704b659f2")
-		)
-		(pin "2"
-			(uuid "6ea202c3-dfef-4799-a19d-40ffa4cd5e5e")
-		)
-		(instances
-			(project "Talki-walki"
-				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "JP2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x04_Socket")
-		(at 133.35 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6e3ff2a7-b302-496f-be2e-a3acef991f09")
-		(property "Reference" "J7"
-			(at 131.318 143.764 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x04_Socket"
-			(at 114.554 145.796 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 133.35 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 133.35 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 133.35 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey_Part_Number" ""
-			(at 133.35 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Product_Number" ""
-			(at 133.35 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "2b6f1037-7bc9-45ef-9a7a-3e87dc8ff9bd")
-		)
-		(pin "4"
-			(uuid "01b236ba-1cc0-4d02-b0e5-0d1374438ed7")
-		)
-		(pin "2"
-			(uuid "62860786-e732-4c4f-9ea6-449600124acc")
-		)
-		(pin "1"
-			(uuid "bcfa5eb9-4698-46cf-85db-e01149204ad1")
-		)
-		(instances
-			(project "Talki-walki"
-				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "J7")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -9574,7 +10006,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 30.48 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9607,7 +10039,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-3502-1-ND"
 			(at 30.48 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9618,7 +10050,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CC0805KRX5R7BB106"
 			(at 30.48 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9655,7 +10087,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "724a23d7-6027-4693-be3a-baccc88abf64")
-		(property "Reference" "C24"
+		(property "Reference" "C25"
 			(at 38.608 127.762 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9677,7 +10109,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 38.1 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9710,7 +10142,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-1344-1-ND"
 			(at 38.1 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9721,7 +10153,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CC0603KRX7R9BB104"
 			(at 38.1 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9741,7 +10173,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "C24")
+					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -9779,7 +10211,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 217.17 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -9812,7 +10244,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "541-100KHCT-ND"
 			(at 217.17 30.48 90)
 			(hide yes)
 			(show_name no)
@@ -9823,7 +10255,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CRCW0603100KFKEA"
 			(at 217.17 30.48 90)
 			(hide yes)
 			(show_name no)
@@ -9855,9 +10287,9 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
 		(dnp yes)
 		(uuid "766f3b37-f699-4b9f-b89b-1187ebd98f82")
 		(property "Reference" "LS1"
@@ -9985,7 +10417,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 114.3 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -10018,7 +10450,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-1061-1-ND"
 			(at 114.3 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -10029,7 +10461,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CC0603JRNPO9BN180"
 			(at 114.3 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -10067,7 +10499,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7c402cca-8bef-4ab1-a654-f404fba608d6")
-		(property "Reference" "R27"
+		(property "Reference" "R29"
 			(at 66.04 58.928 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10087,7 +10519,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 68.58 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -10120,7 +10552,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "541-100KHCT-ND"
 			(at 68.58 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -10131,7 +10563,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CRCW0603100KFKEA"
 			(at 68.58 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -10151,7 +10583,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "R27")
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -10165,8 +10597,8 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "7cb46af4-8ecb-4c1b-ac40-3bd8b1633347")
 		(property "Reference" "J6"
 			(at 78.232 125.984 0)
@@ -10259,6 +10691,109 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C_Small")
+		(at 33.02 154.94 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7d3f1f0a-89cf-46ef-ba28-fec35d9a678d")
+		(property "Reference" "C23"
+			(at 32.004 153.67 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "100nF"
+			(at 40.132 153.67 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 33.02 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 22.86 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey_Part_Number" "311-1344-1-ND"
+			(at 33.02 154.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" "CC0603KRX7R9BB104"
+			(at 33.02 154.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "359cf468-78b2-4358-9c3b-dd61fce5f626")
+		)
+		(pin "1"
+			(uuid "9cb14c8e-6bed-4949-9d44-93329162e156")
+		)
+		(instances
+			(project "Talki-walki"
+				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
+					(reference "C23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 26.67 123.19 90)
 		(unit 1)
@@ -10269,7 +10804,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7d711a41-f30d-419d-89a3-fd5a23010196")
-		(property "Reference" "R23"
+		(property "Reference" "R25"
 			(at 26.67 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10289,7 +10824,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 26.67 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -10322,7 +10857,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-680HRCT-ND"
 			(at 26.67 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -10333,7 +10868,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "RC0603FR-07680RL"
 			(at 26.67 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -10353,7 +10888,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "R23")
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -10370,8 +10905,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "80f72ebf-d3e3-4262-8405-da5ce9f896e6")
-		(property "Reference" "C28"
-			(at 59.182 127.762 0)
+		(property "Reference" "C29"
+			(at 63.754 131.318 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10382,7 +10917,7 @@
 			)
 		)
 		(property "Value" "47pF"
-			(at 58.166 131.572 0)
+			(at 63.754 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10392,7 +10927,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 63.5 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -10425,7 +10960,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-1065-1-ND"
 			(at 63.5 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -10436,7 +10971,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CC0603JRNPO9BN470"
 			(at 63.5 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -10456,7 +10991,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "C28")
+					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -10473,7 +11008,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8587147b-997b-4930-b5d8-4ba392253f47")
-		(property "Reference" "C33"
+		(property "Reference" "C34"
 			(at 120.142 50.292 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10495,7 +11030,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 124.46 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -10528,7 +11063,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-1064-1-ND"
 			(at 124.46 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -10539,7 +11074,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CC0603JRNPO9BN330"
 			(at 124.46 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -10559,7 +11094,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "C33")
+					(reference "C34")
 					(unit 1)
 				)
 			)
@@ -10576,7 +11111,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "85920cc7-8ed8-4c23-842d-166dd771ca2a")
-		(property "Reference" "C26"
+		(property "Reference" "C27"
 			(at 47.752 51.562 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10598,7 +11133,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 52.07 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -10631,7 +11166,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-1065-1-ND"
 			(at 52.07 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -10642,7 +11177,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CC0603JRNPO9BN470"
 			(at 52.07 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -10662,7 +11197,121 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "C26")
+					(reference "C27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "talkiwalki_lib:B05B-PASK")
+		(at 43.18 154.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "85b0fe0c-ca62-45c2-8d65-29067ea9e71d")
+		(property "Reference" "J4"
+			(at 48.26 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "B05B-PASK"
+			(at 42.418 169.164 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "talkiwalki_lib:CONN_B05B-PASK_JST"
+			(at 43.18 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "B05B-PASK"
+			(at 43.18 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 43.18 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey_Part_Number" "455-B05B-PASK-ND"
+			(at 43.18 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" "B05B-PASK"
+			(at 43.18 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f8c7a347-d33b-4d18-b9bf-b0dbfebe41e8")
+		)
+		(pin "2"
+			(uuid "e7cf8a22-5bee-4e94-a38e-9473c6b5d087")
+		)
+		(pin "3"
+			(uuid "43b69fca-a548-4091-b023-28edcff2f349")
+		)
+		(pin "4"
+			(uuid "399963d1-d145-4172-aa51-c81bd4710577")
+		)
+		(pin "5"
+			(uuid "bd650c02-2aee-46b5-bc63-bd6e16a2efbf")
+		)
+		(instances
+			(project "Talki-walki"
+				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -10801,7 +11450,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "891e971e-19a1-47e4-8ec1-c2a50bbe1642")
-		(property "Reference" "C35"
+		(property "Reference" "C36"
 			(at 202.184 49.022 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10823,7 +11472,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 201.93 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -10856,7 +11505,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "399-6929-1-ND"
 			(at 201.93 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -10867,7 +11516,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "C0805C105K3RACAUTO"
 			(at 201.93 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -10887,7 +11536,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "C35")
+					(reference "C36")
 					(unit 1)
 				)
 			)
@@ -10925,7 +11574,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 189.23 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -10958,7 +11607,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-10.0KHRCT-ND"
 			(at 189.23 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -10969,7 +11618,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "RC0603FR-0710KL"
 			(at 189.23 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -11006,7 +11655,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8e133211-ac07-4201-b472-aa8596b2107c")
-		(property "Reference" "C37"
+		(property "Reference" "C38"
 			(at 248.158 55.372 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11028,7 +11677,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 247.65 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -11061,7 +11710,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-1344-1-ND"
 			(at 247.65 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -11072,7 +11721,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CC0603KRX7R9BB104"
 			(at 247.65 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -11092,7 +11741,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "C37")
+					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -11281,7 +11930,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 119.38 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -11314,7 +11963,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "A103738CT-ND"
 			(at 119.38 48.26 90)
 			(hide yes)
 			(show_name no)
@@ -11325,7 +11974,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "FIXED IND 56NH 600MA 310 MOHM"
 			(at 119.38 48.26 90)
 			(hide yes)
 			(show_name no)
@@ -11383,7 +12032,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 196.85 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -11416,7 +12065,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "541-100KHCT-ND"
 			(at 196.85 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -11427,7 +12076,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CRCW0603100KFKEA"
 			(at 196.85 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -11454,118 +12103,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x05_Socket")
-		(at 43.18 160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9c18eb73-5232-418b-9e22-005d1cd8505d")
-		(property "Reference" "J4"
-			(at 37.846 166.624 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x05_Socket"
-			(at 25.4 168.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 43.18 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 43.18 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x05, script generated"
-			(at 43.18 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey_Part_Number" ""
-			(at 43.18 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Product_Number" ""
-			(at 43.18 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9ce1f32f-087c-49b0-83ea-5f0d6449e9aa")
-		)
-		(pin "2"
-			(uuid "127b1a30-aea8-411a-b19c-b24f38810d1a")
-		)
-		(pin "5"
-			(uuid "4082d8e1-8458-4fea-b694-c7df1e228dfc")
-		)
-		(pin "3"
-			(uuid "3d47b86f-3d14-4991-a4ec-453bcd6873b4")
-		)
-		(pin "4"
-			(uuid "41a5055d-f630-46d0-a55d-dee09d3d5902")
-		)
-		(instances
-			(project "Talki-walki"
-				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small")
 		(at 35.56 123.19 90)
 		(unit 1)
@@ -11576,7 +12113,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9e562872-fd86-45e0-b540-61578d26450e")
-		(property "Reference" "R24"
+		(property "Reference" "R26"
 			(at 35.56 119.38 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11596,7 +12133,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 35.56 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -11629,7 +12166,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "541-2.00KHCT-ND"
 			(at 35.56 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -11640,7 +12177,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CRCW06032K00FKEA"
 			(at 35.56 123.19 90)
 			(hide yes)
 			(show_name no)
@@ -11660,7 +12197,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "R24")
+					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -11776,109 +12313,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:Conn_01x02_Socket")
-		(at 55.88 128.27 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ab125c4b-881a-427d-8255-d4c252828e39")
-		(property "Reference" "J5"
-			(at 46.736 129.794 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x02_Socket"
-			(at 39.37 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 55.88 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 55.88 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 55.88 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey_Part_Number" ""
-			(at 55.88 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Product_Number" ""
-			(at 55.88 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "24f53a06-9a2a-4b29-bff0-a3d6e72f195e")
-		)
-		(pin "1"
-			(uuid "2fa8ca05-66f2-4c4b-acb4-6a70466e5116")
-		)
-		(instances
-			(project "Talki-walki"
-				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "J5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small")
 		(at 125.73 92.71 0)
 		(mirror y)
@@ -11910,7 +12344,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 125.73 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -11943,7 +12377,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-10.0KHRCT-ND"
 			(at 125.73 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -11954,7 +12388,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "RC0603FR-0710KL"
 			(at 125.73 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -11991,7 +12425,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "adc427cd-d00c-4d2f-ad67-a3fc3b7e4e30")
-		(property "Reference" "#FLG08"
+		(property "Reference" "#FLG09"
 			(at 45.72 46.355 0)
 			(hide yes)
 			(show_name no)
@@ -12051,7 +12485,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "#FLG08")
+					(reference "#FLG09")
 					(unit 1)
 				)
 			)
@@ -12059,7 +12493,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 80.01 95.25 270)
+		(at 73.66 99.06 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12068,8 +12502,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "adcdcbf7-e8cd-40dc-b2bc-c3edc9cf8987")
-		(property "Reference" "C29"
-			(at 82.042 90.424 90)
+		(property "Reference" "C30"
+			(at 75.692 94.234 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12080,7 +12514,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 82.042 92.456 90)
+			(at 75.692 96.266 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12090,8 +12524,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
-			(at 80.01 95.25 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 73.66 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12102,7 +12536,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 80.01 95.25 0)
+			(at 73.66 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12113,7 +12547,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 69.85 95.25 0)
+			(at 63.5 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12123,8 +12557,8 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
-			(at 80.01 95.25 90)
+		(property "Digikey_Part_Number" "399-6929-1-ND"
+			(at 73.66 99.06 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12134,8 +12568,8 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
-			(at 80.01 95.25 90)
+		(property "Manufacturer_Product_Number" "C0805C105K3RACAUTO"
+			(at 73.66 99.06 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12154,7 +12588,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "C29")
+					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -12171,7 +12605,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ae83ca02-2b2e-4937-8a55-1f4c422ab8ca")
-		(property "Reference" "C34"
+		(property "Reference" "C35"
 			(at 130.302 50.292 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12193,7 +12627,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 134.62 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -12226,7 +12660,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-1061-1-ND"
 			(at 134.62 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -12237,7 +12671,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CC0603JRNPO9BN180"
 			(at 134.62 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -12257,7 +12691,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "C34")
+					(reference "C35")
 					(unit 1)
 				)
 			)
@@ -12271,8 +12705,8 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board no)
-		(in_pos_files yes)
-		(dnp no)
+		(in_pos_files no)
+		(dnp yes)
 		(uuid "b7bdd88c-9516-419e-bcfd-616115cf1218")
 		(property "Reference" "J9"
 			(at 263.906 45.466 0)
@@ -12375,7 +12809,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bbea27e8-1d59-4fc7-9494-fa5c0eb8dcdd")
-		(property "Reference" "C23"
+		(property "Reference" "C24"
 			(at 29.972 53.848 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12463,7 +12897,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "C23")
+					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -12501,7 +12935,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 198.12 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -12534,7 +12968,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-10.0KHRCT-ND"
 			(at 198.12 40.64 90)
 			(hide yes)
 			(show_name no)
@@ -12545,7 +12979,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "RC0603FR-0710KL"
 			(at 198.12 40.64 90)
 			(hide yes)
 			(show_name no)
@@ -12603,7 +13037,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
 			(at 33.02 46.482 90)
 			(hide yes)
 			(show_name no)
@@ -12636,7 +13070,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "490-1037-1-ND"
 			(at 33.02 48.26 90)
 			(hide yes)
 			(show_name no)
@@ -12647,7 +13081,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "FERRITE BEAD 120 OHM 0603 1LN"
 			(at 33.02 48.26 90)
 			(hide yes)
 			(show_name no)
@@ -12705,7 +13139,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 212.09 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -12738,7 +13172,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "541-100KHCT-ND"
 			(at 212.09 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -12749,7 +13183,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CRCW0603100KFKEA"
 			(at 212.09 34.29 90)
 			(hide yes)
 			(show_name no)
@@ -12776,9 +13210,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 120.65 121.92 0)
-		(mirror y)
+		(lib_id "talkiwalki_lib:B2B-XH-A")
+		(at 254 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12786,29 +13219,151 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d28f3738-722d-47f9-944f-887cbb59cf42")
-		(property "Reference" "R29"
-			(at 123.444 120.904 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "10k"
-			(at 123.698 122.682 0)
+		(uuid "dd7cf0df-8699-463f-9ef6-d9898ee8adc9")
+		(property "Reference" "J8"
+			(at 251.206 35.306 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 120.65 121.92 0)
+		(property "Value" "B2B-XH-A"
+			(at 251.206 37.084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "talkiwalki_lib:JST_B2B-XH-A"
+			(at 254 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/B2B-XH-A_JST.pdf"
+			(at 254 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "Connector Header Through Hole 2 position 0.098\" (2.50mm)"
+			(at 254 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/B2B-XH-A_JST.pdf"
+			(at 254 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DigiKey_Part_Number" "455-B2B-XH-A-ND"
+			(at 254 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "JST Sales"
+			(at 254 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7 mm"
+			(at 254 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "B2B-XH-A"
+			(at 254 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/"
+			(at 254 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 254 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Digikey_Part_Number" "455-B2B-XH-A-ND"
+			(at 254 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12818,41 +13373,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 120.65 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 120.65 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Digikey_Part_Number" ""
-			(at 120.65 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Product_Number" ""
-			(at 120.65 121.92 0)
+		(property "Manufacturer_Product_Number" "B2B-XH-A"
+			(at 254 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12863,15 +13385,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "0a132713-1beb-4447-b98f-394270bcf805")
+			(uuid "1068145e-3f42-4761-984b-02cde5278a8b")
 		)
 		(pin "2"
-			(uuid "b00b1398-64a7-44e3-8b5d-40a07fc35682")
+			(uuid "613a74eb-ab47-44bd-a8fc-4bebb02d9537")
 		)
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "R29")
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -12992,6 +13514,196 @@
 		)
 	)
 	(symbol
+		(lib_id "talkiwalki_lib:B2B-XH-A")
+		(at 54.61 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f2427787-9f50-4258-aa03-37f1b4d0e233")
+		(property "Reference" "J5"
+			(at 53.34 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "B2B-XH-A"
+			(at 49.53 136.652 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "talkiwalki_lib:JST_B2B-XH-A"
+			(at 54.61 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/B2B-XH-A_JST.pdf"
+			(at 54.61 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "Connector Header Through Hole 2 position 0.098\" (2.50mm)"
+			(at 54.61 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/B2B-XH-A_JST.pdf"
+			(at 54.61 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DigiKey_Part_Number" "455-B2B-XH-A-ND"
+			(at 54.61 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "JST Sales"
+			(at 54.61 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "7 mm"
+			(at 54.61 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "B2B-XH-A"
+			(at 54.61 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/B2B-XH-A/JST/view-part/"
+			(at 54.61 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 54.61 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Digikey_Part_Number" "455-B2B-XH-A-ND"
+			(at 54.61 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" "B2B-XH-A"
+			(at 54.61 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e33abfbe-174e-4cf3-b1bb-3050da4bc029")
+		)
+		(pin "1"
+			(uuid "1a9e52a7-44dd-4f0e-b8ce-40de61501aa6")
+		)
+		(instances
+			(project "Talki-walki"
+				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 45.72 53.34 0)
 		(unit 1)
@@ -13002,7 +13714,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f8eb17d5-41b6-4942-b927-f7f3baccc32e")
-		(property "Reference" "C25"
+		(property "Reference" "C26"
 			(at 41.402 51.562 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13024,7 +13736,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 45.72 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -13057,7 +13769,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-1344-1-ND"
 			(at 45.72 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -13068,7 +13780,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CC0603KRX7R9BB104"
 			(at 45.72 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -13088,7 +13800,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "C25")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -13106,7 +13818,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f9b23200-ab60-41a3-a192-05523f9c5c04")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR014"
 			(at 20.32 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -13166,7 +13878,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "#PWR012")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -13183,7 +13895,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd5898e1-e416-45ca-938e-339395b690dc")
-		(property "Reference" "C36"
+		(property "Reference" "C37"
 			(at 240.538 55.626 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13205,7 +13917,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 240.03 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -13238,7 +13950,7 @@
 				)
 			)
 		)
-		(property "Digikey_Part_Number" ""
+		(property "Digikey_Part_Number" "311-3502-1-ND"
 			(at 240.03 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -13249,7 +13961,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Product_Number" ""
+		(property "Manufacturer_Product_Number" "CC0805KRX5R7BB106"
 			(at 240.03 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -13269,7 +13981,118 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
-					(reference "C36")
+					(reference "C37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "talkiwalki_lib:B04B-PASK_LFSN")
+		(at 128.27 123.19 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fdc0b613-9544-4da8-8a84-3a8730e0035b")
+		(property "Reference" "J7"
+			(at 133.096 119.126 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "B04B-PASK LFSN"
+			(at 120.904 134.874 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "talkiwalki_lib:CONN_B04B-PASK_JST"
+			(at 128.27 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "B04B-PASK LFSN"
+			(at 128.27 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 128.27 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Digikey_Part_Number" "455-1819-ND"
+			(at 128.27 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Product_Number" "B04B-PASK"
+			(at 128.27 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6942b050-ec9e-4186-8256-1ec26f8ea9a4")
+		)
+		(pin "4"
+			(uuid "4754088f-235f-4c11-85d3-7884a4ab7896")
+		)
+		(pin "1"
+			(uuid "b5cc8dbb-1704-4031-9100-cf637ea7991f")
+		)
+		(pin "3"
+			(uuid "7e4b3aa6-724e-431e-8775-a15be5c486ab")
+		)
+		(instances
+			(project "Talki-walki"
+				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/db085ff8-c246-4a84-ae23-b285e8137475"
+					(reference "J7")
 					(unit 1)
 				)
 			)
