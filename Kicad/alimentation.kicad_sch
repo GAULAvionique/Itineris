@@ -8264,7 +8264,7 @@
 			)
 		)
 	)
-	(global_label "USB_D+_IN"
+	(global_label "USB_IN_D+"
 		(shape input)
 		(at 31.75 48.26 180)
 		(fields_autoplaced yes)
@@ -8480,7 +8480,7 @@
 			)
 		)
 	)
-	(global_label "USB_D-_IN"
+	(global_label "USB_IN_D-"
 		(shape input)
 		(at 35.56 100.33 180)
 		(fields_autoplaced yes)
@@ -8864,7 +8864,7 @@
 			)
 		)
 	)
-	(global_label "USB_D-_IN"
+	(global_label "USB_IN_D-"
 		(shape input)
 		(at 85.09 48.26 0)
 		(fields_autoplaced yes)
@@ -9104,7 +9104,7 @@
 			)
 		)
 	)
-	(global_label "USB_D+_IN"
+	(global_label "USB_IN_D+"
 		(shape input)
 		(at 35.56 74.93 180)
 		(fields_autoplaced yes)
