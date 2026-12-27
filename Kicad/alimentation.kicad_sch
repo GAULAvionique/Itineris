@@ -8936,7 +8936,7 @@
 			)
 		)
 	)
-	(global_label "VSYS_AN"
+	(global_label "VSYS_ADC0_AIN0"
 		(shape input)
 		(at 236.22 76.2 0)
 		(fields_autoplaced yes)
@@ -8948,7 +8948,7 @@
 		)
 		(uuid "a93b8a54-2809-426c-b86f-6d3bb354932d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 247.1881 76.2 0)
+			(at 254.8081 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -6027,7 +6027,7 @@
 		)
 		(uuid "fef920ac-cde4-4fbb-91f1-253387dbabd5")
 	)
-	(global_label "PERIPH_I2Cx_SDA"
+	(global_label "PERIPH_TWI0_SDA"
 		(shape input)
 		(at 67.31 74.93 180)
 		(fields_autoplaced yes)
@@ -6039,7 +6039,7 @@
 		)
 		(uuid "01527e1c-ab45-48a2-988f-1956daa072d6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 47.8148 74.93 0)
+			(at 47.6939 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6339,7 +6339,7 @@
 			)
 		)
 	)
-	(global_label "RADIO_UARTx_TX"
+	(global_label "RADIO_UART1_TX"
 		(shape input)
 		(at 177.8 88.9 270)
 		(fields_autoplaced yes)
@@ -6351,7 +6351,7 @@
 		)
 		(uuid "35225573-1ec8-48f0-96af-12e99b3f4e4b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 177.8 107.2462 90)
+			(at 177.8 107.4276 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6531,7 +6531,7 @@
 			)
 		)
 	)
-	(global_label "RADIO_UARTx_RX"
+	(global_label "RADIO_UART1_RX"
 		(shape input)
 		(at 180.34 88.9 270)
 		(fields_autoplaced yes)
@@ -6543,7 +6543,7 @@
 		)
 		(uuid "53d6a8f9-da41-45a3-9f30-cbe8b554faff")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 180.34 107.5486 90)
+			(at 180.34 107.73 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6555,7 +6555,7 @@
 			)
 		)
 	)
-	(global_label "RADIO_RPOT_VOL_AN"
+	(global_label "RADIO_ADC0_VOL_AIN1"
 		(shape input)
 		(at 201.93 59.69 0)
 		(fields_autoplaced yes)
@@ -6567,7 +6567,7 @@
 		)
 		(uuid "61359c9c-39a8-45dc-90fb-4216e96888bd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 224.0863 59.69 0)
+			(at 225.9006 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6651,7 +6651,7 @@
 			)
 		)
 	)
-	(global_label "FTDI_UARTx_TX"
+	(global_label "FTDI_UART3_TX"
 		(shape input)
 		(at 162.56 88.9 270)
 		(fields_autoplaced yes)
@@ -6663,7 +6663,7 @@
 		)
 		(uuid "6ec153f8-10d6-45b4-a5ff-dfd8bd09dfd9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 162.56 105.6133 90)
+			(at 162.56 105.7947 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7252,7 +7252,7 @@
 			)
 		)
 	)
-	(global_label "PERIPH_I2Cx_SCL"
+	(global_label "PERIPH_TWI0_SCL"
 		(shape input)
 		(at 67.31 77.47 180)
 		(fields_autoplaced yes)
@@ -7264,7 +7264,7 @@
 		)
 		(uuid "e06eac5d-7fa0-47aa-a175-69c6523fff76")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 47.8753 77.47 0)
+			(at 47.7544 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7276,7 +7276,7 @@
 			)
 		)
 	)
-	(global_label "VSYS_AN"
+	(global_label "VSYS_ADC0_AIN0"
 		(shape input)
 		(at 201.93 62.23 0)
 		(fields_autoplaced yes)
@@ -7288,7 +7288,7 @@
 		)
 		(uuid "ef57a7bd-83d8-460f-bdba-85429e153da5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 212.8981 62.23 0)
+			(at 220.5181 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7324,7 +7324,7 @@
 			)
 		)
 	)
-	(global_label "RADIO_RPOT_VOL_AN"
+	(global_label "RADIO_ADC0_VOL_AIN1"
 		(shape input)
 		(at 107.95 133.35 0)
 		(fields_autoplaced yes)
@@ -7336,7 +7336,7 @@
 		)
 		(uuid "f3699b1a-4fa0-4669-b0e2-6f71d7461976")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 130.1063 133.35 0)
+			(at 131.9206 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7348,7 +7348,7 @@
 			)
 		)
 	)
-	(global_label "FTDI_UARTx_RX"
+	(global_label "FTDI_UART3_RX"
 		(shape input)
 		(at 165.1 88.9 270)
 		(fields_autoplaced yes)
@@ -7360,7 +7360,7 @@
 		)
 		(uuid "f545b31f-9b1a-4021-8a8d-4d3d13f86b46")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 165.1 105.9157 90)
+			(at 165.1 106.0971 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

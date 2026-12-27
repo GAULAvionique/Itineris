@@ -4,7 +4,7 @@
 45	1820	8200579322857184	CMakeFiles/Itineris_default_default_XC8_compile.dir/67f8623a97e0f8e180055d6e6a7e2f7b/Itineris/config.mcc/mcc_generated_files/power/src/power.c.o	26136bd4d80c52ce
 71	1827	8200579323117867	CMakeFiles/Itineris_default_default_XC8_compile.dir/67f8623a97e0f8e180055d6e6a7e2f7b/Itineris/config.mcc/mcc_generated_files/system/src/pins.c.o	93421c82806ae7
 77	1829	8200579323166539	CMakeFiles/Itineris_default_default_XC8_compile.dir/67f8623a97e0f8e180055d6e6a7e2f7b/Itineris/config.mcc/mcc_generated_files/system/src/system.c.o	225d7c53ed152355
-31	1831	8200579322708690	CMakeFiles/Itineris_default_default_XC8_compile.dir/C_/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/config.mcc/main.c.o	4b296e2a2660f657
+19	140	8200583386696285	CMakeFiles/Itineris_default_default_XC8_compile.dir/C_/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/config.mcc/main.c.o	4b296e2a2660f657
 60	1832	8200579322997575	CMakeFiles/Itineris_default_default_XC8_compile.dir/d60f260ff1dcdf8fd2f8f820a953c279/config.mcc/mcc_generated_files/system/src/config_bits.c.o	b8cb1dc700069f9d
 89	1834	8200579323287084	CMakeFiles/Itineris_default_default_XC8_compile.dir/67f8623a97e0f8e180055d6e6a7e2f7b/Itineris/config.mcc/mcc_generated_files/uart/src/usart1.c.o	98c5ce5a58d38411
 25	1835	8200579322658692	CMakeFiles/Itineris_default_default_XC8_assemblePreprocess.dir/e196eecde797a220717d23aa205afbbc/mcc_generated_files/system/src/protected_io.S.o	e16fde8ae990b0f4
@@ -14,8 +14,4 @@
 40	1841	8200579322791924	CMakeFiles/Itineris_default_default_XC8_compile.dir/67f8623a97e0f8e180055d6e6a7e2f7b/Itineris/config.mcc/mcc_generated_files/i2c_host/src/twi0.c.o	d2854d5bdecff0fa
 50	1843	8200579322897156	CMakeFiles/Itineris_default_default_XC8_compile.dir/67f8623a97e0f8e180055d6e6a7e2f7b/Itineris/config.mcc/mcc_generated_files/reset/src/rstctrl.c.o	19243651efe71e0f
 35	1846	8200579322751917	CMakeFiles/Itineris_default_default_XC8_compile.dir/67f8623a97e0f8e180055d6e6a7e2f7b/Itineris/config.mcc/mcc_generated_files/adc/src/adc0.c.o	26166980b78451ac
-1846	2366	8200579340864775	C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/out/Itineris/default.elf	9d1b013933f98c30
-8	135	8200583164868462	CMakeFiles/Itineris_default_default_XC8_compile.dir/C_/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/config.mcc/main.c.o	4b296e2a2660f657
-136	302	8200583166151455	C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/out/Itineris/default.elf	9d1b013933f98c30
-19	140	8200583386696285	CMakeFiles/Itineris_default_default_XC8_compile.dir/C_/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/config.mcc/main.c.o	4b296e2a2660f657
 140	295	8200583387900916	C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/out/Itineris/default.elf	9d1b013933f98c30

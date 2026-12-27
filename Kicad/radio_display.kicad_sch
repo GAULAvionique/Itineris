@@ -7872,9 +7872,9 @@
 			)
 		)
 	)
-	(global_label "PERIPH_I2Cx_SDA"
+	(global_label "PERIPH_TWI0_SCL"
 		(shape input)
-		(at 36.83 160.02 180)
+		(at 36.83 162.56 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7882,9 +7882,9 @@
 			)
 			(justify right)
 		)
-		(uuid "083a55a1-574d-41ff-91bb-c1d95ebeed39")
+		(uuid "078ff633-7da2-4863-abc2-ffb7ef23774f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 17.3348 160.02 0)
+			(at 17.2744 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7896,7 +7896,7 @@
 			)
 		)
 	)
-	(global_label "PERIPH_I2Cx_SCL"
+	(global_label "PERIPH_TWI0_SCL"
 		(shape input)
 		(at 113.03 128.27 180)
 		(fields_autoplaced yes)
@@ -7908,7 +7908,7 @@
 		)
 		(uuid "1b9fbc24-dc07-4112-b58c-c3b7cc910040")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 93.5953 128.27 0)
+			(at 93.4744 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7920,7 +7920,7 @@
 			)
 		)
 	)
-	(global_label "PERIPH_I2Cx_SDA"
+	(global_label "PERIPH_TWI0_SDA"
 		(shape input)
 		(at 113.03 130.81 180)
 		(fields_autoplaced yes)
@@ -7932,7 +7932,7 @@
 		)
 		(uuid "25195487-daa1-4002-8032-9c8440da3ab5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 93.5348 130.81 0)
+			(at 93.4139 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8029,30 +8029,6 @@
 		(uuid "31f429f7-2667-4712-910c-a548120dbafe")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 133.35 103.3757 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "PERIPH_I2Cx_SCL"
-		(shape input)
-		(at 36.83 162.56 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "34d148f8-b8a3-428c-897a-e783cf63bd1a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 17.3953 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8520,7 +8496,7 @@
 			)
 		)
 	)
-	(global_label "RADIO_UARTx_RX"
+	(global_label "RADIO_UART1_RX"
 		(shape input)
 		(at 62.23 68.58 180)
 		(fields_autoplaced yes)
@@ -8532,7 +8508,7 @@
 		)
 		(uuid "b9c7a794-55b8-4f26-b347-35e807f4eebf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 43.5814 68.58 0)
+			(at 43.4 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8688,6 +8664,30 @@
 			)
 		)
 	)
+	(global_label "PERIPH_TWI0_SDA"
+		(shape input)
+		(at 36.83 160.02 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e905cbd8-2b70-440c-b40e-eb71394e5e74")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 17.2139 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "SA818_HL"
 		(shape input)
 		(at 62.23 66.04 180)
@@ -8712,7 +8712,7 @@
 			)
 		)
 	)
-	(global_label "RADIO_UARTx_TX"
+	(global_label "RADIO_UART1_TX"
 		(shape input)
 		(at 62.23 71.12 180)
 		(fields_autoplaced yes)
@@ -8724,7 +8724,7 @@
 		)
 		(uuid "eae0f82d-8577-401a-bebb-b8faa9b5e0e8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 43.8838 71.12 0)
+			(at 43.7024 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
