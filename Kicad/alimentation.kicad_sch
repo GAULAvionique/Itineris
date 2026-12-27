@@ -9355,7 +9355,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0685e0ba-ba51-4e60-8a1d-aeee02d4c66d")
-		(property "Reference" "C18"
+		(property "Reference" "C14"
 			(at 180.594 129.032 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9441,7 +9441,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "C18")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -9458,7 +9458,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0882f32d-8f0b-4a93-b813-11776a1659e5")
-		(property "Reference" "C21"
+		(property "Reference" "C17"
 			(at 262.128 52.832 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9544,7 +9544,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "C21")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -10120,7 +10120,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "243c463b-2d90-48bc-8a8c-6ffd0cbe7dab")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR014"
 			(at 214.63 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -10180,7 +10180,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#PWR013")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -10607,7 +10607,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "43332210-cdca-4ac0-8038-68a029ee82e7")
-		(property "Reference" "#FLG03"
+		(property "Reference" "#FLG02"
 			(at 86.36 38.735 0)
 			(hide yes)
 			(show_name no)
@@ -10667,7 +10667,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#FLG03")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -10785,7 +10785,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "53287853-59bb-44a1-bef8-f60d5a4262df")
-		(property "Reference" "C15"
+		(property "Reference" "C11"
 			(at 78.232 89.662 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10871,7 +10871,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "C15")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -10889,7 +10889,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "56812a40-eeba-4219-9f8e-aa229092313d")
-		(property "Reference" "#FLG04"
+		(property "Reference" "#FLG03"
 			(at 125.73 69.215 0)
 			(hide yes)
 			(show_name no)
@@ -10949,7 +10949,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#FLG04")
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -11068,7 +11068,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5ffb5762-2195-47d8-bf24-887e49f6bfbb")
-		(property "Reference" "U9"
+		(property "Reference" "U8"
 			(at 200.66 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11161,7 +11161,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "U9")
+					(reference "U8")
 					(unit 1)
 				)
 			)
@@ -11490,7 +11490,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "78974838-ae1c-40d9-9fa5-ad2b127fd4b7")
-		(property "Reference" "U8"
+		(property "Reference" "U7"
 			(at 147.32 50.546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11589,7 +11589,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "U8")
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -11808,7 +11808,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "826645d4-bc2a-4fc2-8406-0d08f9577fd2")
-		(property "Reference" "#FLG02"
+		(property "Reference" "#FLG01"
 			(at 76.2 38.735 0)
 			(hide yes)
 			(show_name no)
@@ -11868,7 +11868,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#FLG02")
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -11986,7 +11986,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "866fee08-d0cc-494c-838c-d3e66b029f11")
-		(property "Reference" "#FLG05"
+		(property "Reference" "#FLG04"
 			(at 129.54 55.245 0)
 			(hide yes)
 			(show_name no)
@@ -12046,7 +12046,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#FLG05")
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -12184,7 +12184,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8e256e99-a36d-455a-8421-2f3017cc845a")
-		(property "Reference" "C17"
+		(property "Reference" "C13"
 			(at 127.762 60.452 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12270,7 +12270,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "C17")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -12288,7 +12288,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "96672595-adde-474b-bab7-1ff9a4e1d555")
-		(property "Reference" "U6"
+		(property "Reference" "U5"
 			(at 57.15 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12387,7 +12387,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "U6")
+					(reference "U5")
 					(unit 1)
 				)
 			)
@@ -12404,7 +12404,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a3b34d67-d8ca-4e3b-a6b6-65834f200127")
-		(property "Reference" "#FLG08"
+		(property "Reference" "#FLG07"
 			(at 261.62 45.085 0)
 			(hide yes)
 			(show_name no)
@@ -12464,7 +12464,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#FLG08")
+					(reference "#FLG07")
 					(unit 1)
 				)
 			)
@@ -12784,7 +12784,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b33398e1-0c14-480c-b3fb-9fd01178d188")
-		(property "Reference" "U7"
+		(property "Reference" "U6"
 			(at 78.232 120.396 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12895,7 +12895,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "U7")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -13013,7 +13013,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b6f949bf-62fa-4c87-946b-772aadb9b51b")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR012"
 			(at 95.25 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -13073,7 +13073,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#PWR011")
+					(reference "#PWR012")
 					(unit 1)
 				)
 			)
@@ -13090,7 +13090,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7c4ad84-7c10-4618-8901-4286c6ddbe46")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR011"
 			(at 45.72 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -13150,7 +13150,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#PWR010")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -13276,7 +13276,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b8663940-7151-4df4-8b43-c00090fce41b")
-		(property "Reference" "C19"
+		(property "Reference" "C15"
 			(at 214.884 130.302 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13362,7 +13362,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "C19")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -13379,7 +13379,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c3064a7a-a7d1-4669-a3b7-d8852f7ebd1c")
-		(property "Reference" "C20"
+		(property "Reference" "C16"
 			(at 228.092 78.232 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13465,7 +13465,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "C20")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -13583,7 +13583,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c8f7dab0-2017-429a-a7ea-7949d70c6e56")
-		(property "Reference" "C14"
+		(property "Reference" "C10"
 			(at 28.702 129.032 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13669,7 +13669,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "C14")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -13788,7 +13788,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dab5b667-4437-4cb2-8378-48dabc0b4098")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR013"
 			(at 175.26 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -13848,7 +13848,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#PWR012")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -14056,7 +14056,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "de193088-2e1d-4688-a121-7a36671c37e0")
-		(property "Reference" "#FLG07"
+		(property "Reference" "#FLG06"
 			(at 216.535 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -14116,7 +14116,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#FLG07")
+					(reference "#FLG06")
 					(unit 1)
 				)
 			)
@@ -14236,7 +14236,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e216c9a0-856f-4fbe-ae49-531daa6cecbf")
-		(property "Reference" "#FLG06"
+		(property "Reference" "#FLG05"
 			(at 175.26 43.815 0)
 			(hide yes)
 			(show_name no)
@@ -14296,7 +14296,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "#FLG06")
+					(reference "#FLG05")
 					(unit 1)
 				)
 			)
@@ -14623,7 +14623,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f0b895c2-4881-4222-a2a0-f9d2881c1c81")
-		(property "Reference" "C16"
+		(property "Reference" "C12"
 			(at 91.694 137.922 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14709,7 +14709,7 @@
 		(instances
 			(project "Talki-walki"
 				(path "/5b119f5d-8097-40a3-9c90-e89d2987d301/b1a98559-de1f-4081-a680-1a721425dbb2"
-					(reference "C16")
+					(reference "C12")
 					(unit 1)
 				)
 			)

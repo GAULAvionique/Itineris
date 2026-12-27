@@ -1,0 +1,92 @@
+[
+{
+  "directory": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__AVR128DB48__ -IC:\\Users\\gagno\\OneDrive\\Documents\\ULaval\\GAUL\\Itineris\\Microchip\\Itineris\\config.mcc\\mcc_generated_files\\system\\src -c -mcpu=AVR128DB48 -x assembler-with-cpp -mdfp=C:/Users/gagno/.mchp_packs/Microchip/AVR-Dx_DFP/2.8.343/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -Wa,--defsym=__MPLAB_BUILD=1 -o CMakeFiles\\Itineris_default_default_XC8_assemblePreprocess.dir\\e196eecde797a220717d23aa205afbbc\\mcc_generated_files\\system\\src\\protected_io.S.o -c C:\\Users\\gagno\\OneDrive\\Documents\\ULaval\\GAUL\\Itineris\\Microchip\\Itineris\\config.mcc\\mcc_generated_files\\system\\src\\protected_io.S",
+  "file": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/config.mcc/mcc_generated_files/system/src/protected_io.S",
+  "output": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default/CMakeFiles/Itineris_default_default_XC8_assemblePreprocess.dir/e196eecde797a220717d23aa205afbbc/mcc_generated_files/system/src/protected_io.S.o"
+},
+{
+  "directory": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__AVR128DB48__ -c -mcpu=AVR128DB48 -x c -mdfp=C:/Users/gagno/.mchp_packs/Microchip/AVR-Dx_DFP/2.8.343/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\Itineris_default_default_XC8_compile.dir\\C_\\Users\\gagno\\OneDrive\\Documents\\ULaval\\GAUL\\Itineris\\Microchip\\Itineris\\config.mcc\\main.c.o -c C:\\Users\\gagno\\OneDrive\\Documents\\ULaval\\GAUL\\Itineris\\Microchip\\Itineris\\config.mcc\\main.c",
+  "file": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/config.mcc/main.c",
+  "output": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default/CMakeFiles/Itineris_default_default_XC8_compile.dir/C_/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/config.mcc/main.c.o"
+},
+{
+  "directory": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__AVR128DB48__ -c -mcpu=AVR128DB48 -x c -mdfp=C:/Users/gagno/.mchp_packs/Microchip/AVR-Dx_DFP/2.8.343/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\Itineris_default_default_XC8_compile.dir\\67f8623a97e0f8e180055d6e6a7e2f7b\\Itineris\\config.mcc\\mcc_generated_files\\adc\\src\\adc0.c.o -c C:\\Users\\gagno\\OneDrive\\Documents\\ULaval\\GAUL\\Itineris\\Microchip\\Itineris\\config.mcc\\mcc_generated_files\\adc\\src\\adc0.c",
+  "file": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/config.mcc/mcc_generated_files/adc/src/adc0.c",
+  "output": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default/CMakeFiles/Itineris_default_default_XC8_compile.dir/67f8623a97e0f8e180055d6e6a7e2f7b/Itineris/config.mcc/mcc_generated_files/adc/src/adc0.c.o"
+},
+{
+  "directory": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__AVR128DB48__ -c -mcpu=AVR128DB48 -x c -mdfp=C:/Users/gagno/.mchp_packs/Microchip/AVR-Dx_DFP/2.8.343/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\Itineris_default_default_XC8_compile.dir\\67f8623a97e0f8e180055d6e6a7e2f7b\\Itineris\\config.mcc\\mcc_generated_files\\i2c_host\\src\\twi0.c.o -c C:\\Users\\gagno\\OneDrive\\Documents\\ULaval\\GAUL\\Itineris\\Microchip\\Itineris\\config.mcc\\mcc_generated_files\\i2c_host\\src\\twi0.c",
+  "file": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/config.mcc/mcc_generated_files/i2c_host/src/twi0.c",
+  "output": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default/CMakeFiles/Itineris_default_default_XC8_compile.dir/67f8623a97e0f8e180055d6e6a7e2f7b/Itineris/config.mcc/mcc_generated_files/i2c_host/src/twi0.c.o"
+},
+{
+  "directory": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__AVR128DB48__ -c -mcpu=AVR128DB48 -x c -mdfp=C:/Users/gagno/.mchp_packs/Microchip/AVR-Dx_DFP/2.8.343/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\Itineris_default_default_XC8_compile.dir\\67f8623a97e0f8e180055d6e6a7e2f7b\\Itineris\\config.mcc\\mcc_generated_files\\power\\src\\power.c.o -c C:\\Users\\gagno\\OneDrive\\Documents\\ULaval\\GAUL\\Itineris\\Microchip\\Itineris\\config.mcc\\mcc_generated_files\\power\\src\\power.c",
+  "file": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/config.mcc/mcc_generated_files/power/src/power.c",
+  "output": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default/CMakeFiles/Itineris_default_default_XC8_compile.dir/67f8623a97e0f8e180055d6e6a7e2f7b/Itineris/config.mcc/mcc_generated_files/power/src/power.c.o"
+},
+{
+  "directory": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__AVR128DB48__ -c -mcpu=AVR128DB48 -x c -mdfp=C:/Users/gagno/.mchp_packs/Microchip/AVR-Dx_DFP/2.8.343/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\Itineris_default_default_XC8_compile.dir\\67f8623a97e0f8e180055d6e6a7e2f7b\\Itineris\\config.mcc\\mcc_generated_files\\reset\\src\\rstctrl.c.o -c C:\\Users\\gagno\\OneDrive\\Documents\\ULaval\\GAUL\\Itineris\\Microchip\\Itineris\\config.mcc\\mcc_generated_files\\reset\\src\\rstctrl.c",
+  "file": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/config.mcc/mcc_generated_files/reset/src/rstctrl.c",
+  "output": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default/CMakeFiles/Itineris_default_default_XC8_compile.dir/67f8623a97e0f8e180055d6e6a7e2f7b/Itineris/config.mcc/mcc_generated_files/reset/src/rstctrl.c.o"
+},
+{
+  "directory": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__AVR128DB48__ -c -mcpu=AVR128DB48 -x c -mdfp=C:/Users/gagno/.mchp_packs/Microchip/AVR-Dx_DFP/2.8.343/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\Itineris_default_default_XC8_compile.dir\\67f8623a97e0f8e180055d6e6a7e2f7b\\Itineris\\config.mcc\\mcc_generated_files\\system\\src\\clock.c.o -c C:\\Users\\gagno\\OneDrive\\Documents\\ULaval\\GAUL\\Itineris\\Microchip\\Itineris\\config.mcc\\mcc_generated_files\\system\\src\\clock.c",
+  "file": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/config.mcc/mcc_generated_files/system/src/clock.c",
+  "output": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default/CMakeFiles/Itineris_default_default_XC8_compile.dir/67f8623a97e0f8e180055d6e6a7e2f7b/Itineris/config.mcc/mcc_generated_files/system/src/clock.c.o"
+},
+{
+  "directory": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__AVR128DB48__ -c -mcpu=AVR128DB48 -x c -mdfp=C:/Users/gagno/.mchp_packs/Microchip/AVR-Dx_DFP/2.8.343/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\Itineris_default_default_XC8_compile.dir\\d60f260ff1dcdf8fd2f8f820a953c279\\config.mcc\\mcc_generated_files\\system\\src\\config_bits.c.o -c C:\\Users\\gagno\\OneDrive\\Documents\\ULaval\\GAUL\\Itineris\\Microchip\\Itineris\\config.mcc\\mcc_generated_files\\system\\src\\config_bits.c",
+  "file": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/config.mcc/mcc_generated_files/system/src/config_bits.c",
+  "output": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default/CMakeFiles/Itineris_default_default_XC8_compile.dir/d60f260ff1dcdf8fd2f8f820a953c279/config.mcc/mcc_generated_files/system/src/config_bits.c.o"
+},
+{
+  "directory": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__AVR128DB48__ -c -mcpu=AVR128DB48 -x c -mdfp=C:/Users/gagno/.mchp_packs/Microchip/AVR-Dx_DFP/2.8.343/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\Itineris_default_default_XC8_compile.dir\\67f8623a97e0f8e180055d6e6a7e2f7b\\Itineris\\config.mcc\\mcc_generated_files\\system\\src\\interrupt.c.o -c C:\\Users\\gagno\\OneDrive\\Documents\\ULaval\\GAUL\\Itineris\\Microchip\\Itineris\\config.mcc\\mcc_generated_files\\system\\src\\interrupt.c",
+  "file": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/config.mcc/mcc_generated_files/system/src/interrupt.c",
+  "output": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default/CMakeFiles/Itineris_default_default_XC8_compile.dir/67f8623a97e0f8e180055d6e6a7e2f7b/Itineris/config.mcc/mcc_generated_files/system/src/interrupt.c.o"
+},
+{
+  "directory": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__AVR128DB48__ -c -mcpu=AVR128DB48 -x c -mdfp=C:/Users/gagno/.mchp_packs/Microchip/AVR-Dx_DFP/2.8.343/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\Itineris_default_default_XC8_compile.dir\\67f8623a97e0f8e180055d6e6a7e2f7b\\Itineris\\config.mcc\\mcc_generated_files\\system\\src\\pins.c.o -c C:\\Users\\gagno\\OneDrive\\Documents\\ULaval\\GAUL\\Itineris\\Microchip\\Itineris\\config.mcc\\mcc_generated_files\\system\\src\\pins.c",
+  "file": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/config.mcc/mcc_generated_files/system/src/pins.c",
+  "output": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default/CMakeFiles/Itineris_default_default_XC8_compile.dir/67f8623a97e0f8e180055d6e6a7e2f7b/Itineris/config.mcc/mcc_generated_files/system/src/pins.c.o"
+},
+{
+  "directory": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__AVR128DB48__ -c -mcpu=AVR128DB48 -x c -mdfp=C:/Users/gagno/.mchp_packs/Microchip/AVR-Dx_DFP/2.8.343/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\Itineris_default_default_XC8_compile.dir\\67f8623a97e0f8e180055d6e6a7e2f7b\\Itineris\\config.mcc\\mcc_generated_files\\system\\src\\system.c.o -c C:\\Users\\gagno\\OneDrive\\Documents\\ULaval\\GAUL\\Itineris\\Microchip\\Itineris\\config.mcc\\mcc_generated_files\\system\\src\\system.c",
+  "file": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/config.mcc/mcc_generated_files/system/src/system.c",
+  "output": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default/CMakeFiles/Itineris_default_default_XC8_compile.dir/67f8623a97e0f8e180055d6e6a7e2f7b/Itineris/config.mcc/mcc_generated_files/system/src/system.c.o"
+},
+{
+  "directory": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__AVR128DB48__ -c -mcpu=AVR128DB48 -x c -mdfp=C:/Users/gagno/.mchp_packs/Microchip/AVR-Dx_DFP/2.8.343/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\Itineris_default_default_XC8_compile.dir\\67f8623a97e0f8e180055d6e6a7e2f7b\\Itineris\\config.mcc\\mcc_generated_files\\timer\\src\\tcb0.c.o -c C:\\Users\\gagno\\OneDrive\\Documents\\ULaval\\GAUL\\Itineris\\Microchip\\Itineris\\config.mcc\\mcc_generated_files\\timer\\src\\tcb0.c",
+  "file": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/config.mcc/mcc_generated_files/timer/src/tcb0.c",
+  "output": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default/CMakeFiles/Itineris_default_default_XC8_compile.dir/67f8623a97e0f8e180055d6e6a7e2f7b/Itineris/config.mcc/mcc_generated_files/timer/src/tcb0.c.o"
+},
+{
+  "directory": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__AVR128DB48__ -c -mcpu=AVR128DB48 -x c -mdfp=C:/Users/gagno/.mchp_packs/Microchip/AVR-Dx_DFP/2.8.343/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\Itineris_default_default_XC8_compile.dir\\67f8623a97e0f8e180055d6e6a7e2f7b\\Itineris\\config.mcc\\mcc_generated_files\\uart\\src\\usart1.c.o -c C:\\Users\\gagno\\OneDrive\\Documents\\ULaval\\GAUL\\Itineris\\Microchip\\Itineris\\config.mcc\\mcc_generated_files\\uart\\src\\usart1.c",
+  "file": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/config.mcc/mcc_generated_files/uart/src/usart1.c",
+  "output": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default/CMakeFiles/Itineris_default_default_XC8_compile.dir/67f8623a97e0f8e180055d6e6a7e2f7b/Itineris/config.mcc/mcc_generated_files/uart/src/usart1.c.o"
+},
+{
+  "directory": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__AVR128DB48__ -c -mcpu=AVR128DB48 -x c -mdfp=C:/Users/gagno/.mchp_packs/Microchip/AVR-Dx_DFP/2.8.343/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\Itineris_default_default_XC8_compile.dir\\67f8623a97e0f8e180055d6e6a7e2f7b\\Itineris\\config.mcc\\mcc_generated_files\\uart\\src\\usart3.c.o -c C:\\Users\\gagno\\OneDrive\\Documents\\ULaval\\GAUL\\Itineris\\Microchip\\Itineris\\config.mcc\\mcc_generated_files\\uart\\src\\usart3.c",
+  "file": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/config.mcc/mcc_generated_files/uart/src/usart3.c",
+  "output": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default/CMakeFiles/Itineris_default_default_XC8_compile.dir/67f8623a97e0f8e180055d6e6a7e2f7b/Itineris/config.mcc/mcc_generated_files/uart/src/usart3.c.o"
+},
+{
+  "directory": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default",
+  "command": "\"c:\\Program Files\\Microchip\\xc8\\v4.00\\bin\\xc8-cc.exe\" -DXPRJ_default=default -D__AVR128DB48__ -c -mcpu=AVR128DB48 -x c -mdfp=C:/Users/gagno/.mchp_packs/Microchip/AVR-Dx_DFP/2.8.343/xc8 -Wl,--gc-sections -O0 -ffunction-sections -fdata-sections -fshort-enums -funsigned-char -funsigned-bitfields -Wall -gdwarf-3 -mno-const-data-in-progmem -o CMakeFiles\\Itineris_default_default_XC8_compile.dir\\67f8623a97e0f8e180055d6e6a7e2f7b\\Itineris\\config.mcc\\mcc_generated_files\\vref\\src\\vref.c.o -c C:\\Users\\gagno\\OneDrive\\Documents\\ULaval\\GAUL\\Itineris\\Microchip\\Itineris\\config.mcc\\mcc_generated_files\\vref\\src\\vref.c",
+  "file": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/config.mcc/mcc_generated_files/vref/src/vref.c",
+  "output": "C:/Users/gagno/OneDrive/Documents/ULaval/GAUL/Itineris/Microchip/Itineris/_build/Itineris/default/CMakeFiles/Itineris_default_default_XC8_compile.dir/67f8623a97e0f8e180055d6e6a7e2f7b/Itineris/config.mcc/mcc_generated_files/vref/src/vref.c.o"
+}
+]

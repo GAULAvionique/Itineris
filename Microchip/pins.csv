@@ -1,0 +1,25 @@
+Location,Pin Name,Module,Function,Direction,Custom Name,Start High,Inverted I/O,Pull-up,Input/Sense Configuration [ISC]
+11,PC1,USART1,RXD,input,RADIO_UART1_RX,false,false,false,Interrupt disabled but input buffer enabled
+10,PC0,USART1,TXD,output,RADIO_UART1_TX,true,false,false,Interrupt disabled but input buffer enabled
+5,PB1,USART3,RXD,input,FTDI_UART3_RX,false,false,false,Interrupt disabled but input buffer enabled
+4,PB0,USART3,TXD,output,FTDI_UART3_TX,true,false,false,Interrupt disabled but input buffer enabled
+47,PA3,TWI0,SCL,in/out,PERIPH_TWI0_SCL,false,false,false,Interrupt disabled but input buffer enabled
+46,PA2,TWI0,SDA,in/out,PERIPH_TWI0_SDA,false,false,false,Interrupt disabled but input buffer enabled
+20,PD0,ADC0,AINx,input,VSYS_AN,false,false,false,Digital Input Buffer disabled
+21,PD1,ADC0,AINx,input,RADIO_RPOT_VOL_AN,false,false,false,Digital Input Buffer disabled
+6,PB2,Pins,GPIO,input,RTC_SQW,false,false,true,Sense Falling Edge
+7,PB3,Pins,GPIO,input,USB_PG,false,false,false,Interrupt disabled but input buffer enabled
+8,PB4,Pins,GPIO,input,USB_CH,false,false,false,Interrupt disabled but input buffer enabled
+12,PC2,Pins,GPIO,input,RADIO_AUDIO_ON,false,false,false,Sense Both Edges
+22,PD2,Pins,GPIO,input,RADIO_BTN_PTT,false,false,true,Sense Both Edges
+30,PE0,Pins,GPIO,input,OLED_BTN_U,false,false,true,Interrupt disabled but input buffer enabled
+31,PE1,Pins,GPIO,input,OLED_BTN_D,false,false,true,Interrupt disabled but input buffer enabled
+32,PE2,Pins,GPIO,input,OLED_BTN_L,false,false,true,Interrupt disabled but input buffer enabled
+33,PE3,Pins,GPIO,input,OLED_BTN_R,false,false,true,Interrupt disabled but input buffer enabled
+36,PF2,Pins,GPIO,input,RADIO_ENC_A_CANAL,false,false,false,Sense Both Edges
+37,PF3,Pins,GPIO,input,RADIO_ENC_B_CANAL,false,false,false,Sense Both Edges
+38,PF4,Pins,GPIO,input,RADIO_ENC_LCK_CANAL,false,false,true,Interrupt disabled but input buffer enabled
+13,PC3,Pins,GPIO,output,RADIO_PTT,true,false,false,Interrupt disabled but input buffer enabled
+16,PC4,Pins,GPIO,output,RADIO_PD,false,false,false,Interrupt disabled but input buffer enabled
+17,PC5,Pins,GPIO,output,RADIO_RF_PWR,true,false,false,Interrupt disabled but input buffer enabled
+18,PC6,Pins,GPIO,output,SPEAKER_AMP_EN,false,false,false,Interrupt disabled but input buffer enabled
