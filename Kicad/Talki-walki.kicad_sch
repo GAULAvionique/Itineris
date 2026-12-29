@@ -4089,7 +4089,7 @@
 	)
 	(text "INTERNAL PU"
 		(exclude_from_sim no)
-		(at 167.386 100.33 90)
+		(at 167.64 100.33 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4856,6 +4856,16 @@
 			(type default)
 		)
 		(uuid "471fe939-858b-43a4-923c-0d8b5c2c2e12")
+	)
+	(wire
+		(pts
+			(xy 41.91 148.59) (xy 40.64 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "494a50c3-229f-4bfa-9a2d-149d391d9adc")
 	)
 	(wire
 		(pts
@@ -6629,7 +6639,7 @@
 	)
 	(global_label "RADIO_BTN_PTT"
 		(shape input)
-		(at 40.64 148.59 0)
+		(at 41.91 148.59 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6639,7 +6649,7 @@
 		)
 		(uuid "6c7ad300-60ab-4f8b-bd87-f3e93cbb059c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 57.8976 148.59 0)
+			(at 59.1676 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

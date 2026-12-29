@@ -6420,7 +6420,7 @@
 		)
 		(uuid "dfb17df8-678b-471c-b04c-3d982f2f7f8e")
 	)
-	(text "Li-ion/Li-Po 3.0V | 3.7V | 4.2V\nCutoff 3.4V FIRMWARE\nCutoff 2.4V DW01A\n1600mAh minimum\n~3h - 2000mA"
+	(text "Li-ion/Li-Po 3.0V | 3.7V | 4.2V\nCutoff 3.4V FIRMWARE\nCutoff 2.4V DW01A\n1600mAh minimum\n~3h - 2000mAh"
 		(exclude_from_sim no)
 		(at 183.896 32.766 0)
 		(effects
@@ -6868,6 +6868,16 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 74.93) (xy 82.55 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f170cfb-c37c-4695-a92b-9de9f93ac499")
+	)
+	(wire
+		(pts
 			(xy 86.36 40.64) (xy 87.63 40.64)
 		)
 		(stroke
@@ -6965,16 +6975,6 @@
 			(type default)
 		)
 		(uuid "2f97d10f-63ab-4f0f-ab5e-10def409bbf5")
-	)
-	(wire
-		(pts
-			(xy 78.74 105.41) (xy 82.55 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "32d19a6f-c76c-413f-84f9-bf0c843d566c")
 	)
 	(wire
 		(pts
@@ -7288,16 +7288,6 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 74.93) (xy 82.55 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66745cd0-b13f-47e9-b255-7a8f36927e05")
-	)
-	(wire
-		(pts
 			(xy 135.89 40.64) (xy 137.16 40.64)
 		)
 		(stroke
@@ -7568,6 +7558,16 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 105.41) (xy 82.55 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9014aba8-cc52-457a-bd56-c1aae864558c")
+	)
+	(wire
+		(pts
 			(xy 180.34 127) (xy 186.69 127)
 		)
 		(stroke
@@ -7585,6 +7585,16 @@
 			(type default)
 		)
 		(uuid "9396eae2-42fa-4a2d-9c7b-76688ef11820")
+	)
+	(wire
+		(pts
+			(xy 35.56 74.93) (xy 36.83 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "941c4b16-de51-47da-bf2d-7b03cf116de3")
 	)
 	(wire
 		(pts
@@ -7755,6 +7765,16 @@
 			(type default)
 		)
 		(uuid "b101659a-2be2-45c1-91e8-80d02089f85e")
+	)
+	(wire
+		(pts
+			(xy 35.56 100.33) (xy 36.83 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1a506b2-aab2-48f2-b7a5-d27c12fec7a4")
 	)
 	(wire
 		(pts
@@ -8038,16 +8058,6 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 74.93) (xy 36.83 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ed1c2f6b-2119-4f5d-9c49-beb590199b84")
-	)
-	(wire
-		(pts
 			(xy 85.09 53.34) (xy 81.28 53.34)
 		)
 		(stroke
@@ -8085,16 +8095,6 @@
 			(type default)
 		)
 		(uuid "fa7234d1-5949-4b32-9194-0ab277da7207")
-	)
-	(wire
-		(pts
-			(xy 35.56 100.33) (xy 36.83 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fcf532af-4c4e-46f7-bc7b-38f220a7431f")
 	)
 	(global_label "BQ24090_PG"
 		(shape input)
@@ -8458,7 +8458,7 @@
 	)
 	(global_label "USB_D-"
 		(shape input)
-		(at 82.55 105.41 0)
+		(at 82.55 74.93 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8468,7 +8468,7 @@
 		)
 		(uuid "67f6bbf5-f4c2-43ae-9db6-899f4d7c819b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 93.1552 105.41 0)
+			(at 93.1552 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8482,7 +8482,7 @@
 	)
 	(global_label "USB_IN_D-"
 		(shape input)
-		(at 35.56 100.33 180)
+		(at 35.56 74.93 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8492,7 +8492,7 @@
 		)
 		(uuid "6a3a28be-a550-48b8-8623-140d7568b27e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 22.0519 100.33 0)
+			(at 22.0519 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8626,7 +8626,7 @@
 	)
 	(global_label "USB_D+"
 		(shape input)
-		(at 82.55 74.93 0)
+		(at 82.55 105.41 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8636,7 +8636,7 @@
 		)
 		(uuid "832cab39-cae1-4a7c-87be-9cfea353775a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 93.1552 74.93 0)
+			(at 93.1552 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9106,7 +9106,7 @@
 	)
 	(global_label "USB_IN_D+"
 		(shape input)
-		(at 35.56 74.93 180)
+		(at 35.56 100.33 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9116,7 +9116,7 @@
 		)
 		(uuid "e0f62ea7-6d60-4a94-ac9d-463c4155beed")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 22.0519 74.93 0)
+			(at 22.0519 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9798,7 +9798,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "DMP2035U-7"
+		(property "Datasheet" "https://www.digikey.ca/en/products/detail/diodes-incorporated/DMP2035U-7/2178761"
 			(at 250.19 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -13202,7 +13202,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "DMP2035U-7"
+		(property "Datasheet" "https://www.digikey.ca/en/products/detail/diodes-incorporated/DMP2035U-7/2178761"
 			(at 203.2 55.88 0)
 			(hide yes)
 			(show_name no)

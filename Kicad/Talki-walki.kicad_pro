@@ -549,7 +549,7 @@
         "wire_width": 6
       },
       {
-        "clearance": 0.25,
+        "clearance": 0.2,
         "name": "Power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2,
@@ -571,7 +571,7 @@
         "via_drill": 0.3
       },
       {
-        "clearance": 0.25,
+        "clearance": 0.2,
         "diff_pair_gap": 0.15,
         "diff_pair_width": 0.22,
         "name": "USB_90R",

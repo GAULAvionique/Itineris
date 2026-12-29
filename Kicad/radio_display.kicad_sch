@@ -7072,7 +7072,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 80.01) (xy 134.62 80.01)
+			(xy 133.35 80.01) (xy 135.89 80.01)
 		)
 		(stroke
 			(width 0)
@@ -8570,7 +8570,7 @@
 	)
 	(global_label "SA818_HL"
 		(shape input)
-		(at 134.62 80.01 0)
+		(at 135.89 80.01 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8580,7 +8580,7 @@
 		)
 		(uuid "cd33024d-c21e-428a-924b-699e369287e0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 146.858 80.01 0)
+			(at 148.128 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12821,7 +12821,7 @@
 			)
 		)
 		(property "Value" "220uF"
-			(at 19.304 56.388 90)
+			(at 27.178 56.642 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
